@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  PHOTOGRAPHER
+  CLIENT
+}
+
+model Business {
+  id        Int      @id @default(autoincrement())
+  name      String
+  slug      String   @unique
+  createdAt DateTime @default(now())
+
+  users User[]
+}
+
+model AuthSession {
+  id           Int      @id @default(autoincrement())
+  refreshToken String   @unique
+  userId       Int
+  createdAt    DateTime @default(now())
+  expiresAt    DateTime
+  
+  User         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  isActive  Boolean  @default(true)
+
+  role Role @default(CLIENT)
+
+  createAt  DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  businessId Int?
+  business   Business? @relation(fields: [businessId], references: [id])
+
+  sessions AuthSession[]
+}
