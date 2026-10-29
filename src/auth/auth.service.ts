@@ -18,6 +18,7 @@ export class AuthService {
         private jwtService: JwtService
     ) {}
 
+
     async register(dto: RegisterDto) {
         const existingUser = await this.prisma.user.findUnique({
             where: {
@@ -89,10 +90,5 @@ export class AuthService {
             accessToken: this.jwtService.sign(payload),
             refreshToken
         };
-
-        // return {
-        //     message: 'Login successful',
-        //     refreshToken
-        // };
     }
 }

@@ -1,0 +1,14 @@
+import { Module } from '@nestjs/common';
+import { EventsController } from './events.controller';
+import { EventsService } from './events.service';
+import { Prisma } from 'generated/prisma/browser';
+import { PrismaService } from 'src/prisma/prisma.service';
+
+@Module({
+  controllers: [EventsController],
+  providers: [
+    EventsService,
+    PrismaService,
+  ],
+})
+export class EventsModule {}

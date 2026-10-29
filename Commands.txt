@@ -1,0 +1,4 @@
+Prisma 
+    Migrations 
+        npx prisma migrate dev --name event_name //Run Migrations
+        

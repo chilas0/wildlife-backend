@@ -13,6 +13,12 @@ enum Role {
   CLIENT
 }
 
+enum EventAccess {
+  FREE
+  PAID
+  PRIVATE
+}
+
 model Business {
   id        Int      @id @default(autoincrement())
   name      String
@@ -47,4 +53,30 @@ model User {
   business   Business? @relation(fields: [businessId], references: [id])
 
   sessions AuthSession[]
+}
+
+model Event {
+  id          Int      @id @default(autoincrement())
+  title       String
+  slug        String   @unique
+  description String?
+  access      EventAccess @default(FREE)
+  isPublished   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  isActive    Boolean  @default(true)
+
+  photos Photo[]
+}
+
+model Photo {
+  id            Int      @id @default(autoincrement())
+  title         String?
+  imageUrl      String
+  thumbnailUrl  String?
+  price         Float?
+  isPublished   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  eventId       Int
+  event       Event    @relation(fields: [eventId],references: [id])
 }
