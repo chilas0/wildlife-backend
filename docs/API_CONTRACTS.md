@@ -14,3 +14,5 @@
 Los errores públicos tienen statusCode, code, message y requestId. Las cuotas devuelven 429 con Retry-After. Los passwords nuevos requieren al menos ocho caracteres y un máximo de 72 bytes UTF-8. El contrato se prepara para documentación OpenAPI y carece de una ruta Swagger pública.
 
 El contrato legible por herramientas está en [auth.openapi.json](auth.openapi.json).
+
+Los endpoints de eventos y fotos se retiraron. El contrato de autenticación sigue vigente. La recuperación requiere, además de un adaptador de entrega configurado, que la base tenga la migración de `PasswordReset`.

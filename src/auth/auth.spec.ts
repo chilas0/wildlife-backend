@@ -24,7 +24,7 @@ describe('Authentication response contracts', () => {
     isActive: true,
     password: '',
     refreshTokenHash: 'internal fixture',
-    businessId: 2,
+    internalFlag: true,
   };
   const prisma = {
     $queryRaw: jest.fn().mockResolvedValue([{ id: 1 }]),

@@ -35,7 +35,7 @@ describe('Public HTTP boundary', () => {
   });
 
   it.each(['/events', '/events/admin', '/events/1', '/photos'])(
-    'isolates legacy route %s',
+    'returns 404 for retired route %s',
     async (path) => {
       await request(app.getHttpServer()).get(path).expect(404);
     },
