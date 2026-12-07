@@ -11,8 +11,8 @@ export class PasswordRecoveryController {
 
   @Post('forgot')
   @HttpCode(202)
-  request(@Body() dto: RequestPasswordResetDto): Promise<void> {
-    return this.recovery.request(dto.email);
+  request(@Body() dto: RequestPasswordResetDto): void {
+    this.recovery.request(dto.email, dto.locale);
   }
 
   @Post('reset')

@@ -432,6 +432,7 @@
     "/auth/password/forgot": {
       "post": {
         "summary": "Request password recovery",
+        "description": "Accepts the request for asynchronous processing. The response is empty for known and unknown email addresses. The optional locale overrides the configured default.",
         "security": [],
         "requestBody": {
           "required": true,
@@ -445,7 +446,7 @@
         },
         "responses": {
           "202": {
-            "description": "Success"
+            "description": "Accepted for background processing"
           },
           "400": {
             "description": "Invalid request",
@@ -652,6 +653,11 @@
             "type": "string",
             "format": "email",
             "maxLength": 254
+          },
+          "locale": {
+            "type": "string",
+            "enum": ["es", "en"],
+            "description": "Optional email locale. Uses the server default when omitted."
           }
         }
       },

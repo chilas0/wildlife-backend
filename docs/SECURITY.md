@@ -30,6 +30,13 @@ Auditoría de estabilización del 7 de diciembre de 2026. Los hallazgos del cód
 - Para Angular SSR, evaluar cookies HttpOnly, Secure y SameSite en un BFF, con defensa CSRF y sin cachear datos personales. El contrato actual usa Bearer y entrega el refresh token al consumidor autorizado. Evitar guardar tokens persistentes en localStorage.
 - Asignar roles fuera del registro público. La autorización por propiedad se implementará con cada recurso comercial usando la identidad estable del principal.
 
+## Entrega de recuperación por correo
+
+- El 202 se emite antes de buscar la cuenta o contactar SMTP. Una dirección desconocida, una cuenta inactiva y un fallo posterior de SMTP tienen el mismo contrato HTTP. La capacidad global del proceso y la carga agregada siguen siendo observables. El rate limiting de recuperación permanece activo y el trabajo en curso está limitado.
+- El enlace se construye con `PASSWORD_RESET_URL`, con HTTPS obligatorio en producción. El token viaja en el correo y se guarda solo como SHA-256 en PostgreSQL. El storefront deberá usar `Referrer-Policy: no-referrer` y evitar incluir esa URL en registros o analítica.
+- El correo escapa atributos HTML dinámicos y valida remitente, destinatario y encabezados. Nodemailer deshabilita acceso a archivos y URL del mensaje, exige certificados válidos y usa TLS 1.2 como mínimo. Los fallos HTTP conservan el contrato genérico y los mensajes de diagnóstico omiten detalles del proveedor.
+- Mailpit es exclusivo de loopback en desarrollo. Antes de habilitar SMTP real, validar identidad del remitente, SPF, DKIM, DMARC, alertas, límites de entrega y retención. No existe un endpoint genérico de envío.
+
 ## Diagnóstico del lockfile en Windows
 
 El 7 de diciembre de 2026, `npm audit --json` contabilizó **23 entradas** (19 moderadas y 4 altas) y `npm audit --omit=dev --json` contabilizó **4 altas**. Esas entradas incluyen paquetes ascendentes marcados por dependencia. Los siete avisos de origen del informe completo se detallan abajo. Los rangos se contrastaron con GitHub Advisory Database. En el caso de la cancelación de `glob`, GitHub documenta también una rama 14 afectada que el informe de este lockfile no muestra.

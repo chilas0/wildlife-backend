@@ -30,3 +30,9 @@ Para compilar usa `npm.cmd run build`. Para ejecutar la salida local con las var
 - [Migraciones y datos](docs/DATABASE.md)
 - [Pruebas](docs/TESTING.md)
 - [Progreso de remediación](docs/SECURITY_REMEDIATION_PROGRESS.md)
+- [Plan del servicio de correo](docs/EMAIL_SERVICE_PLAN.md)
+- [Progreso del servicio de correo](docs/EMAIL_SERVICE_PROGRESS.md)
+
+## Correo local
+
+Ejecuta `docker compose -f compose.mail.yaml up -d --wait`. En tu configuración local, activa `MAIL_ENABLED=true`, define `PASSWORD_RESET_TTL_SECONDS` y conserva los valores de Mailpit de `.env.example`. Inicia el backend con `npm.cmd run start:dev` y abre `http://127.0.0.1:8025`. La guía [TESTING.md](docs/TESTING.md) incluye la secuencia de Postman y la comprobación de sesión revocada.
