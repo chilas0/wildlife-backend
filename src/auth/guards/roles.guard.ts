@@ -1,60 +1,36 @@
 import {
-    CanActivate,
-    ExecutionContext,
-    ForbiddenException,
-    Injectable,
+  CanActivate,
+  ExecutionContext,
+  ForbiddenException,
+  Injectable,
+  UnauthorizedException,
 } from '@nestjs/common';
-
-import { Reflector }
-from '@nestjs/core';
-
-import { ROLES_KEY }
-from '../decorators/roles.decorator';
+import { Reflector } from '@nestjs/core';
+import { Role } from '@prisma/client';
+import { ROLES_KEY } from '../decorators/roles.decorator';
+import type { AuthenticatedUser } from '../dto/auth-response.dto';
 
 @Injectable()
-export class RolesGuard
-implements CanActivate {
+export class RolesGuard implements CanActivate {
+  constructor(private readonly reflector: Reflector) {}
 
-    constructor(
-        private reflector: Reflector,
-    ) {}
-
-    canActivate(
-        context: ExecutionContext,
-    ): boolean {
-
-        const requiredRoles =
-            this.reflector.getAllAndOverride<
-                string[]
-            >(
-                ROLES_KEY,
-                [
-                    context.getHandler(),
-                    context.getClass(),
-                ],
-            );
-
-        if (!requiredRoles) {
-            return true;
-        }
-
-        const request =
-            context.switchToHttp()
-            .getRequest();
-
-        const user = request.user;
-
-        const hasRole =
-            requiredRoles.includes(
-                user.role,
-            );
-
-        if (!hasRole) {
-            throw new ForbiddenException(
-                'Access denied',
-            );
-        }
-
-        return true;
+  canActivate(context: ExecutionContext): boolean {
+    const allowed = this.reflector.getAllAndOverride<Role[]>(ROLES_KEY, [
+      context.getHandler(),
+      context.getClass(),
+    ]);
+    if (allowed === undefined) {
+      return true;
     }
+    const { user } = context
+      .switchToHttp()
+      .getRequest<{ user?: AuthenticatedUser }>();
+    if (!user) {
+      throw new UnauthorizedException();
+    }
+    if (!allowed.includes(user.role)) {
+      throw new ForbiddenException('Access denied');
+    }
+    return true;
+  }
 }

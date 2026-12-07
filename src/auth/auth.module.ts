@@ -1,22 +1,44 @@
 import { Module } from '@nestjs/common';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
-import { JwtStrategy } from './jwt.strategy';
-import { AuthService } from './auth.service';
+import { AppConfig } from '../config/app.config';
+import { ConfigModule } from '../config/config.module';
+import { PrismaModule } from '../prisma/prisma.module';
 import { AuthController } from './auth.controller';
-import { PrismaService } from 'src/prisma/prisma.service';
+import { AuthService } from './auth.service';
+import { PasswordRecoveryController } from './password-recovery.controller';
+import {
+  PASSWORD_RESET_DELIVERY,
+  PasswordRecoveryService,
+} from './password-recovery.service';
+import { JwtStrategy } from './jwt.strategy';
 
 @Module({
   imports: [
-    PassportModule, 
-    JwtModule.register({
-      secret: process.env.JWT_SECRET,
-      signOptions: {
-        expiresIn: Number(process.env.JWT_EXPIRES_IN)
-      },
+    PrismaModule,
+    ConfigModule,
+    PassportModule,
+    JwtModule.registerAsync({
+      imports: [ConfigModule],
+      inject: [AppConfig],
+      useFactory: (config: AppConfig) => ({
+        secret: config.jwtSecret,
+        signOptions: {
+          algorithm: 'HS256',
+          expiresIn: config.accessTokenSeconds,
+          ...(config.jwtIssuer && config.jwtAudience
+            ? { issuer: config.jwtIssuer, audience: config.jwtAudience }
+            : {}),
+        },
+      }),
     }),
   ],
-  controllers: [AuthController],
-  providers: [AuthService, PrismaService, JwtStrategy],
+  controllers: [AuthController, PasswordRecoveryController],
+  providers: [
+    AuthService,
+    JwtStrategy,
+    PasswordRecoveryService,
+    { provide: PASSWORD_RESET_DELIVERY, useValue: null },
+  ],
 })
 export class AuthModule {}

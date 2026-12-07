@@ -1,0 +1,100 @@
+import {
+  BadRequestException,
+  Inject,
+  Injectable,
+  Logger,
+  Optional,
+  ServiceUnavailableException,
+} from '@nestjs/common';
+import * as bcrypt from 'bcrypt';
+import { createHash, randomBytes } from 'node:crypto';
+import { AppConfig } from '../config/app.config';
+import { PrismaService } from '../prisma/prisma.service';
+import { ResetPasswordDto } from './dto/password-recovery.dto';
+
+export const PASSWORD_RESET_DELIVERY = Symbol('password reset delivery');
+
+export interface PasswordResetDelivery {
+  send(email: string, token: string): Promise<void>;
+}
+
+function digest(token: string): string {
+  return createHash('sha256').update(token).digest('hex');
+}
+
+@Injectable()
+export class PasswordRecoveryService {
+  private readonly logger = new Logger(PasswordRecoveryService.name);
+
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly config: AppConfig,
+    @Optional()
+    @Inject(PASSWORD_RESET_DELIVERY)
+    private readonly delivery?: PasswordResetDelivery,
+  ) {}
+
+  async request(email: string): Promise<void> {
+    if (!this.delivery || !this.config.passwordResetSeconds) {
+      throw new ServiceUnavailableException('Password recovery is unavailable');
+    }
+    const user = await this.prisma.user.findUnique({
+      where: { email, isActive: true },
+      select: { id: true, email: true },
+    });
+    if (!user) {
+      return;
+    }
+    const token = randomBytes(32).toString('hex');
+    const reset = {
+      tokenHash: digest(token),
+      expiresAt: new Date(Date.now() + this.config.passwordResetSeconds * 1000),
+      usedAt: null,
+    };
+    await this.prisma.passwordReset.upsert({
+      where: { userId: user.id },
+      update: reset,
+      create: { userId: user.id, ...reset },
+    });
+    try {
+      await this.delivery.send(user.email, token);
+    } catch {
+      this.logger.warn('Password recovery delivery failed');
+    }
+  }
+
+  async reset({ token, password }: ResetPasswordDto): Promise<void> {
+    const tokenHash = digest(token);
+    const reset = await this.prisma.passwordReset.findUnique({
+      where: { tokenHash },
+      select: { userId: true },
+    });
+    if (!reset) {
+      throw new BadRequestException('Invalid reset token');
+    }
+    const passwordHash = await bcrypt.hash(password, 12);
+    await this.prisma.$transaction(async (tx) => {
+      const user = await tx.user.updateMany({
+        where: { id: reset.userId, isActive: true },
+        data: { password: passwordHash },
+      });
+      const now = new Date();
+      const consumed = await tx.passwordReset.updateMany({
+        where: {
+          userId: reset.userId,
+          tokenHash,
+          usedAt: null,
+          expiresAt: { gt: now },
+        },
+        data: { usedAt: now },
+      });
+      if (user.count !== 1 || consumed.count !== 1) {
+        throw new BadRequestException('Invalid reset token');
+      }
+      await tx.authSession.updateMany({
+        where: { userId: reset.userId, expiresAt: { gt: now } },
+        data: { expiresAt: now },
+      });
+    });
+  }
+}
