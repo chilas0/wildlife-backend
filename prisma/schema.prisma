@@ -13,22 +13,6 @@ enum Role {
   CLIENT
 }
 
-enum EventAccess {
-  FREE
-  PAID
-  PRIVATE
-}
-
-model Business {
-  id        Int      @id @default(autoincrement())
-  name      String
-  slug      String   @unique
-  createdAt DateTime @default(now())
-
-  users User[]
-}
-
-
 model AuthSession {
   id               Int      @id @default(autoincrement())
   refreshTokenHash String   @unique
@@ -51,37 +35,8 @@ model User {
   createAt  DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  businessId Int?
-  business   Business? @relation(fields: [businessId], references: [id])
-
   sessions AuthSession[]
   passwordReset PasswordReset?
-}
-
-model Event {
-  id          Int      @id @default(autoincrement())
-  title       String
-  slug        String   @unique
-  description String?
-  access      EventAccess @default(FREE)
-  isPublished   Boolean  @default(false)
-  createdAt   DateTime @default(now())
-  isActive    Boolean  @default(true)
-
-  photos Photo[]
-}
-
-model Photo {
-  id            Int      @id @default(autoincrement())
-  title         String?
-  imageUrl      String
-  thumbnailUrl  String?
-  price         Float?
-  isPublished   Boolean  @default(false)
-  createdAt   DateTime @default(now())
-
-  eventId       Int
-  event       Event    @relation(fields: [eventId],references: [id])
 }
 
 model PasswordReset {
