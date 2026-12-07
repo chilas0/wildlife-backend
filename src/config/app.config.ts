@@ -1,4 +1,5 @@
 import { Injectable } from '@nestjs/common';
+import { MailConfig, readMailConfig } from './mail.config';
 
 function positiveInteger(
   name: string,
@@ -29,11 +30,17 @@ export class AppConfig {
       : positiveInteger('PASSWORD_RESET_TTL_SECONDS', 2147483647);
   readonly port = positiveInteger('PORT', 65535, 3000);
   readonly corsOrigins: string[];
+  readonly mail?: MailConfig;
 
   constructor() {
     if (!['development', 'test', 'production'].includes(this.environment)) {
       throw new Error('Invalid configuration for NODE_ENV');
     }
+    this.mail = readMailConfig(
+      process.env,
+      this.environment,
+      this.passwordResetSeconds,
+    );
     if (Boolean(this.jwtIssuer) !== Boolean(this.jwtAudience)) {
       throw new Error('Invalid configuration for JWT_ISSUER_AND_AUDIENCE');
     }

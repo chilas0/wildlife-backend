@@ -1,5 +1,15 @@
 # Pruebas del backend
 
+## Aceptación local del correo de recuperación
+
+1. Desde la raíz, ejecuta `docker compose -f compose.mail.yaml up -d --wait`. SMTP escucha en `127.0.0.1:1025` y el buzón web en `http://127.0.0.1:8025`. Compose no configura relay ni forwarding.
+2. Usa una base de desarrollo desechable con el historial Prisma aplicado. Conserva tu configuración existente y define localmente `MAIL_ENABLED=true`, `MAIL_HOST=127.0.0.1`, `MAIL_PORT=1025`, `MAIL_SECURE=false`, `MAIL_REQUIRE_TLS=false`, `MAIL_FROM_ADDRESS=no-reply@kowo.test`, `PASSWORD_RESET_TTL_SECONDS=600` y `PASSWORD_RESET_URL=http://localhost:4200/reset-password`. Inicia Nest con `npm.cmd run start:dev`.
+3. En Postman usa `http://localhost:3000`. Registra con `POST /auth/register` y entra con `POST /auth/login`, usando un correo de prueba como `recuperacion@example.test` y una contraseña creada para esta prueba. Guarda el access token y refresh token iniciales como variables privadas de la sesión de Postman.
+4. Envía `POST /auth/password/forgot` con JSON `{"email":"recuperacion@example.test","locale":"es"}`. Espera 202 vacío. Abre Mailpit y copia el valor de `token` del enlace de recuperación. El storefront es opcional para esta prueba.
+5. Envía `POST /auth/password/reset` con JSON `{"token":"{{reset_token}}","password":"{{new_test_password}}"}`, usando una contraseña nueva de prueba. Espera 204. Repite el mismo reset y espera 400.
+6. Repite login con la contraseña anterior (401) y con la nueva (201). Usa el Bearer inicial en `GET /auth/me` (401) y el refresh token inicial en `POST /auth/refresh` (401). Verifica el nuevo Bearer con `GET /auth/me` (200).
+7. Para automatizar el trayecto SMTP real, apunta `TEST_MAILPIT_URL` a Mailpit, habilita el correo de prueba y ejecuta `npm.cmd run test:postgres` con una base aislada. Sin esa variable, Jest omite el caso SMTP y ejecuta la integración con adaptador en memoria.
+
 - `npm test -- --runInBand` ejecuta las pruebas unitarias y las de contrato HTTP con Prisma sustituido.
 - `npm run test:e2e -- --runInBand` verifica el arranque de la API con Prisma sustituido y aplica la configuración HTTP de la aplicación.
 - `npm run typecheck` comprueba los tipos y `npm run build` compila el backend.

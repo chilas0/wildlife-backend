@@ -2,6 +2,7 @@ import { randomUUID } from 'node:crypto';
 import { NestExpressApplication } from '@nestjs/platform-express';
 import { Test } from '@nestjs/testing';
 import { Role } from '@prisma/client';
+import { setTimeout as delay } from 'node:timers/promises';
 import request from 'supertest';
 import { AppModule } from '../src/app.module';
 import { PASSWORD_RESET_DELIVERY } from '../src/auth/password-recovery.service';
@@ -160,9 +161,35 @@ describe('Authentication with isolated PostgreSQL', () => {
       .expect(202);
     expect(delivery).not.toHaveBeenCalled();
     await base().post('/auth/password/forgot').send({ email }).expect(202);
+    for (
+      let attempt = 0;
+      attempt < 100 && !delivery.mock.calls.length;
+      attempt += 1
+    ) {
+      await delay(25);
+    }
     expect(delivery).toHaveBeenCalledTimes(1);
     const [, token] = delivery.mock.calls[0];
     const newPassword = 'new-fixture-password';
+    await base()
+      .post('/auth/password/reset')
+      .send({
+        token: '0'.repeat(64),
+        password: newPassword,
+      })
+      .expect(400);
+    await prisma.passwordReset.updateMany({
+      where: { user: { email } },
+      data: { expiresAt: new Date(0) },
+    });
+    await base()
+      .post('/auth/password/reset')
+      .send({ token, password: newPassword })
+      .expect(400);
+    await prisma.passwordReset.updateMany({
+      where: { user: { email } },
+      data: { expiresAt: new Date(Date.now() + 60_000) },
+    });
     const responses = await Promise.all([
       base()
         .post('/auth/password/reset')

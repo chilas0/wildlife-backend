@@ -12,11 +12,16 @@ import {
   PasswordRecoveryService,
 } from './password-recovery.service';
 import { JwtStrategy } from './jwt.strategy';
+import { MailModule } from '../mail/mail.module';
+import { MailService } from '../mail/mail.service';
+import { renderPasswordReset } from '../mail/password-reset.template';
+import type { PasswordResetDelivery } from './password-recovery.service';
 
 @Module({
   imports: [
     PrismaModule,
     ConfigModule,
+    MailModule,
     PassportModule,
     JwtModule.registerAsync({
       imports: [ConfigModule],
@@ -38,7 +43,28 @@ import { JwtStrategy } from './jwt.strategy';
     AuthService,
     JwtStrategy,
     PasswordRecoveryService,
-    { provide: PASSWORD_RESET_DELIVERY, useValue: null },
+    {
+      provide: PASSWORD_RESET_DELIVERY,
+      inject: [AppConfig, MailService],
+      useFactory: (
+        config: AppConfig,
+        mail: MailService,
+      ): PasswordResetDelivery | null => {
+        const options = config.mail;
+        if (!options) return null;
+        return {
+          send: (to, token, locale) =>
+            mail.send({
+              to,
+              ...renderPasswordReset(
+                options.passwordResetUrl,
+                token,
+                locale ?? options.defaultLocale,
+              ),
+            }),
+        };
+      },
+    },
   ],
 })
 export class AuthModule {}
