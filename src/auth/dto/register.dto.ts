@@ -1,9 +1,13 @@
-import { IsEmail, MinLength } from 'class-validator';
+import { IsEmail, IsString, MaxLength, MinLength } from 'class-validator';
+import { IsBcryptPassword } from './is-bcrypt-password';
 
 export class RegisterDto {
-    @IsEmail()
-    email: string;
+  @IsEmail()
+  @MaxLength(254)
+  email!: string;
 
-    @MinLength(8)
-    password: string;
+  @IsString()
+  @MinLength(8)
+  @IsBcryptPassword()
+  password!: string;
 }

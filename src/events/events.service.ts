@@ -1,6 +1,7 @@
+import { Prisma } from '@prisma/client';
 import { Injectable } from '@nestjs/common';
 
-import { PrismaService } from 'src/prisma/prisma.service';
+import { PrismaService } from '../prisma/prisma.service';
 
 import { CreateEventDto } from './dto/create-event.dto';
 
@@ -44,7 +45,7 @@ export class EventsService {
     async findAdmin(
         published?: string,
     ) {
-        let where: any = {
+        const where: Prisma.EventWhereInput = {
             isActive: true,
         };
 

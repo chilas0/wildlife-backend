@@ -6,6 +6,7 @@
       "request": "launch",
       "name": "Debug NestJS (Windows)",
       "runtimeExecutable": "node",
+      "envFile": "${workspaceFolder}/.env",
       "runtimeArgs": [
         "--inspect",
         "-r",

@@ -4,7 +4,7 @@ import { IsEnum, IsOptional, IsString } from "class-validator";
 export class CreateEventDto {
 
     @IsString()
-    title: string;
+    title!: string;
 
     @IsOptional()
     @IsString()

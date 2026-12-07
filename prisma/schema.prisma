@@ -28,15 +28,17 @@ model Business {
   users User[]
 }
 
+
 model AuthSession {
-  id           Int      @id @default(autoincrement())
-  refreshToken String   @unique
-  userId       Int
-  createdAt    DateTime @default(now())
-  expiresAt    DateTime
-  
-  User         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  id               Int      @id @default(autoincrement())
+  refreshTokenHash String   @unique
+  userId           Int
+  createdAt        DateTime @default(now())
+  expiresAt        DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
+
 
 model User {
   id        Int      @id @default(autoincrement())
@@ -53,6 +55,7 @@ model User {
   business   Business? @relation(fields: [businessId], references: [id])
 
   sessions AuthSession[]
+  passwordReset PasswordReset?
 }
 
 model Event {
@@ -79,4 +82,12 @@ model Photo {
 
   eventId       Int
   event       Event    @relation(fields: [eventId],references: [id])
+}
+
+model PasswordReset {
+  userId    Int       @id
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
 }

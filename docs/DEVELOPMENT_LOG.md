@@ -1,0 +1,13 @@
+# Registro de desarrollo
+
+## 7 de diciembre de 2026
+
+- Fase 01, KOWO-SEC-001. Se conservaron las proyecciones Prisma y los DTO de la implementación existente. Se amplió la suite de autenticación para comprobar la proyección HTTP de una renovación exitosa y el diagnóstico de un fallo interno con datos sintéticos. La suite usa la configuración HTTP de la aplicación.
+- Verificación de Fase 01. Jest 18/18, E2E 10/10, chequeo de tipos y compilación correctos.
+- AGENTS.md autoriza la ejecución directa y la transición automática entre fases aprobadas. El estado reproducible de cada fase se mantiene en SECURITY_REMEDIATION_PROGRESS.md.
+- Fases 02–18. Se verificó la implementación existente con las suites HTTP y PostgreSQL. Se amplió la prueba JWT para emisor y audiencia. La copia aislada instaló con el lockfile y generó Prisma Client 6.19.3. Se ajustó la configuración TypeScript para excluir artefactos locales de la compilación y emitir el punto de entrada usado por `start:prod`. El README ahora describe la instalación de KOWO.
+- PostgreSQL 17, únicamente desechable. Cuatro pruebas de integración aprobadas, seis migraciones aplicadas en una base vacía y esquema coincidente. Un segundo ensayo preservó una sesión sintética tras respaldo, restauración y backfill aditivo.
+- La auditoría npm pasó de 30 a 23 entradas tras adoptar el lockfile generado con cambios compatibles. La variante de producción identificó cuatro entradas altas asociadas al CLI Prisma. El diagnóstico de arranque usa una instancia directa de ConsoleLogger para registrar el error sanitizado aunque Nest aún no haya habilitado el logger.
+- Verificación final desde una copia sin `.env`, dependencias ni cliente generado previos. Instalación desde el lockfile actualizado, generación Prisma, Jest 18/18, E2E 10/10, tipos y compilación correctos. `start:prod` encontró la entrada compilada y terminó con código 1 y un diagnóstico sanitizado al recibir un `NODE_ENV` inválido.
+- Entorno local Windows. Se añadieron las configuraciones faltantes de ambiente, puerto y TTL de renovación a `.env`, con 600 segundos exclusivamente para desarrollo. Nest CLI y el perfil de VS Code cargan el archivo. PostgreSQL respondió a consultas de solo lectura y Prisma Client 6.19.3 se generó correctamente. `migrate status` informó pendiente `20261207180000_password_recovery`. El backend arrancó en desarrollo y devolvió 401 para perfil anónimo, 400 para login inválido y 503 para recuperación sin adaptador. Se mantuvo intacta la base local.
+- Verificación del ajuste local con Node 24.18.0 y npm 11.16.0. Jest 18/18, E2E 10/10, chequeo de tipos y revisión del diff aprobados. Auditoría de 23 entradas y contraste de versiones parcheadas en SECURITY.md. El lockfile conserva sus versiones.
