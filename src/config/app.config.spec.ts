@@ -35,6 +35,8 @@ describe('AppConfig', () => {
 
   it('enforces an exact HTTPS origin in production', () => {
     process.env.NODE_ENV = 'production';
+    process.env.EMAIL_VERIFICATION_URL =
+      'https://store.example.test/verify-email';
     process.env.CORS_ORIGINS = 'http://store.example.test';
     expect(() => new AppConfig()).toThrow(
       'Invalid configuration for CORS_ORIGINS',

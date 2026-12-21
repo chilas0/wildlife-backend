@@ -18,3 +18,7 @@
 
 - En `feature/email-service` se incorporaron MailModule, Nodemailer 10.6.4 y Mailpit 1.34.1. Recuperación conserva sus endpoints y acepta idioma opcional. Las peticiones válidas reciben 202 antes de consultar la cuenta o el transporte. Las plantillas ES/EN producen HTML y texto.
 - Verificados Prisma, 26 pruebas unitarias, 10 E2E, 5 de integración con PostgreSQL desechable, SMTP real a Mailpit, tipos, build y arranque compilado con configuración de prueba. La versión del paquete sigue en 0.1.0. El proveedor real y la aceptación manual quedan pendientes.
+
+## 8 de diciembre de 2026 — gestión de usuarios v0.3.0
+
+Implementados los cambios de autenticación, perfil, direcciones y catálogo territorial. La versión de ambos manifiestos sigue en 0.2.0 hasta la aceptación. Consulta [progreso y evidencia](USER_MANAGEMENT_PROGRESS.md) y [corte manual](USER_MANAGEMENT_RELEASE.md).

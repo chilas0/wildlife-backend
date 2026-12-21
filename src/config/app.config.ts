@@ -31,10 +31,36 @@ export class AppConfig {
   readonly port = positiveInteger('PORT', 65535, 3000);
   readonly corsOrigins: string[];
   readonly mail?: MailConfig;
+  readonly emailVerificationSeconds = positiveInteger(
+    'EMAIL_VERIFICATION_TTL_SECONDS',
+    2147483647,
+    86400,
+  );
+  readonly emailVerificationUrl: string;
 
   constructor() {
     if (!['development', 'test', 'production'].includes(this.environment)) {
       throw new Error('Invalid configuration for NODE_ENV');
+    }
+    try {
+      const configured =
+        process.env.EMAIL_VERIFICATION_URL ??
+        (this.environment === 'production'
+          ? ''
+          : 'http://localhost:4200/verify-email');
+      const url = new URL(configured);
+      if (
+        !['http:', 'https:'].includes(url.protocol) ||
+        url.username ||
+        url.password ||
+        url.hash ||
+        (this.environment === 'production' && url.protocol !== 'https:')
+      ) {
+        throw new Error();
+      }
+      this.emailVerificationUrl = url.href;
+    } catch {
+      throw new Error('Invalid configuration for EMAIL_VERIFICATION_URL');
     }
     this.mail = readMailConfig(
       process.env,

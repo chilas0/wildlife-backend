@@ -1,0 +1,6918 @@
+[
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10101",
+      "name": "Carmen"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10102",
+      "name": "Merced"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10103",
+      "name": "Hospital"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10104",
+      "name": "Catedral"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10105",
+      "name": "Zapote"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10106",
+      "name": "San Francisco de Dos Ríos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10107",
+      "name": "Uruca"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10108",
+      "name": "Mata Redonda"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10109",
+      "name": "Pavas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10110",
+      "name": "Hatillo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "101",
+      "name": "San José"
+    },
+    "district": {
+      "code": "10111",
+      "name": "San Sebastián"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "102",
+      "name": "Escazú"
+    },
+    "district": {
+      "code": "10201",
+      "name": "Escazú"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "102",
+      "name": "Escazú"
+    },
+    "district": {
+      "code": "10202",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "102",
+      "name": "Escazú"
+    },
+    "district": {
+      "code": "10203",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10301",
+      "name": "Desamparados"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10302",
+      "name": "San Miguel"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10303",
+      "name": "San Juan de Dios"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10304",
+      "name": "San Rafael Arriba"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10305",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10306",
+      "name": "Frailes"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10307",
+      "name": "Patarrá"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10308",
+      "name": "San Cristobal"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10309",
+      "name": "Rosario"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10310",
+      "name": "Damas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10311",
+      "name": "San Rafael Abajo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10312",
+      "name": "Gravilias"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "103",
+      "name": "Desamparados"
+    },
+    "district": {
+      "code": "10313",
+      "name": "Los Guido"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10401",
+      "name": "Santiago"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10402",
+      "name": "Mercedes Sur"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10403",
+      "name": "Barbacoas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10404",
+      "name": "Grifo Alto"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10405",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10406",
+      "name": "Candelarita"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10407",
+      "name": "Desamparaditos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10408",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "104",
+      "name": "Puriscal"
+    },
+    "district": {
+      "code": "10409",
+      "name": "Chires"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "105",
+      "name": "Tarrazú"
+    },
+    "district": {
+      "code": "10501",
+      "name": "San Marcos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "105",
+      "name": "Tarrazú"
+    },
+    "district": {
+      "code": "10502",
+      "name": "San Lorenzo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "105",
+      "name": "Tarrazú"
+    },
+    "district": {
+      "code": "10503",
+      "name": "San Carlos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10601",
+      "name": "Aserrí"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10602",
+      "name": "Tarbaca"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10603",
+      "name": "Vuelta de Jorco"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10604",
+      "name": "San Gabriel"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10605",
+      "name": "Legua"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10606",
+      "name": "Monterrey"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "106",
+      "name": "Aserrí"
+    },
+    "district": {
+      "code": "10607",
+      "name": "Salitrillos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10701",
+      "name": "Colón"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10702",
+      "name": "Guayabo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10703",
+      "name": "Tabarcia"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10704",
+      "name": "Piedras Negras"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10705",
+      "name": "Picagres"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10706",
+      "name": "Jaris"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "107",
+      "name": "Mora"
+    },
+    "district": {
+      "code": "10707",
+      "name": "Quitirrisí"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10801",
+      "name": "Guadalupe"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10802",
+      "name": "San Francisco"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10803",
+      "name": "Calle Blancos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10804",
+      "name": "Mata de Plátano"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10805",
+      "name": "Ipís"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10806",
+      "name": "Rancho Redondo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "108",
+      "name": "Goicoechea"
+    },
+    "district": {
+      "code": "10807",
+      "name": "Purral"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10901",
+      "name": "Santa Ana"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10902",
+      "name": "Salitral"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10903",
+      "name": "Pozos"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10904",
+      "name": "Uruca"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10905",
+      "name": "Piedades"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "109",
+      "name": "Santa Ana"
+    },
+    "district": {
+      "code": "10906",
+      "name": "Brasil"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "110",
+      "name": "Alajuelita"
+    },
+    "district": {
+      "code": "11001",
+      "name": "Alajuelita"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "110",
+      "name": "Alajuelita"
+    },
+    "district": {
+      "code": "11002",
+      "name": "San Josecito"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "110",
+      "name": "Alajuelita"
+    },
+    "district": {
+      "code": "11003",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "110",
+      "name": "Alajuelita"
+    },
+    "district": {
+      "code": "11004",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "110",
+      "name": "Alajuelita"
+    },
+    "district": {
+      "code": "11005",
+      "name": "San Felipe"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "111",
+      "name": "Vázquez de Coronado"
+    },
+    "district": {
+      "code": "11101",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "111",
+      "name": "Vázquez de Coronado"
+    },
+    "district": {
+      "code": "11102",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "111",
+      "name": "Vázquez de Coronado"
+    },
+    "district": {
+      "code": "11103",
+      "name": "Dulce Nombre de Jesús"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "111",
+      "name": "Vázquez de Coronado"
+    },
+    "district": {
+      "code": "11104",
+      "name": "Patalillo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "111",
+      "name": "Vázquez de Coronado"
+    },
+    "district": {
+      "code": "11105",
+      "name": "Cascajal"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "112",
+      "name": "Acosta"
+    },
+    "district": {
+      "code": "11201",
+      "name": "San Ignacio"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "112",
+      "name": "Acosta"
+    },
+    "district": {
+      "code": "11202",
+      "name": "Guaitil"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "112",
+      "name": "Acosta"
+    },
+    "district": {
+      "code": "11203",
+      "name": "Palmichal"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "112",
+      "name": "Acosta"
+    },
+    "district": {
+      "code": "11204",
+      "name": "Cangrejal"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "112",
+      "name": "Acosta"
+    },
+    "district": {
+      "code": "11205",
+      "name": "Sabanillas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "113",
+      "name": "Tibás"
+    },
+    "district": {
+      "code": "11301",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "113",
+      "name": "Tibás"
+    },
+    "district": {
+      "code": "11302",
+      "name": "Cinco Esquinas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "113",
+      "name": "Tibás"
+    },
+    "district": {
+      "code": "11303",
+      "name": "Anselmo Llorente"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "113",
+      "name": "Tibás"
+    },
+    "district": {
+      "code": "11304",
+      "name": "León XIII"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "113",
+      "name": "Tibás"
+    },
+    "district": {
+      "code": "11305",
+      "name": "Colima"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "114",
+      "name": "Moravia"
+    },
+    "district": {
+      "code": "11401",
+      "name": "San Vicente"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "114",
+      "name": "Moravia"
+    },
+    "district": {
+      "code": "11402",
+      "name": "San Jerónimo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "114",
+      "name": "Moravia"
+    },
+    "district": {
+      "code": "11403",
+      "name": "La Trinidad"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "115",
+      "name": "Montes de Oca"
+    },
+    "district": {
+      "code": "11501",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "115",
+      "name": "Montes de Oca"
+    },
+    "district": {
+      "code": "11502",
+      "name": "Sabanilla"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "115",
+      "name": "Montes de Oca"
+    },
+    "district": {
+      "code": "11503",
+      "name": "Mercedes"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "115",
+      "name": "Montes de Oca"
+    },
+    "district": {
+      "code": "11504",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "116",
+      "name": "Turrubares"
+    },
+    "district": {
+      "code": "11601",
+      "name": "San Pablo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "116",
+      "name": "Turrubares"
+    },
+    "district": {
+      "code": "11602",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "116",
+      "name": "Turrubares"
+    },
+    "district": {
+      "code": "11603",
+      "name": "San Juan de Mata"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "116",
+      "name": "Turrubares"
+    },
+    "district": {
+      "code": "11604",
+      "name": "San Luis"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "116",
+      "name": "Turrubares"
+    },
+    "district": {
+      "code": "11605",
+      "name": "Carara"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "117",
+      "name": "Dota"
+    },
+    "district": {
+      "code": "11701",
+      "name": "Santa María"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "117",
+      "name": "Dota"
+    },
+    "district": {
+      "code": "11702",
+      "name": "Jardín"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "117",
+      "name": "Dota"
+    },
+    "district": {
+      "code": "11703",
+      "name": "Copey"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "118",
+      "name": "Curridabat"
+    },
+    "district": {
+      "code": "11801",
+      "name": "Curridabat"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "118",
+      "name": "Curridabat"
+    },
+    "district": {
+      "code": "11802",
+      "name": "Granadilla"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "118",
+      "name": "Curridabat"
+    },
+    "district": {
+      "code": "11803",
+      "name": "Sánchez"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "118",
+      "name": "Curridabat"
+    },
+    "district": {
+      "code": "11804",
+      "name": "Tirrases"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11901",
+      "name": "San Isidro de El General"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11902",
+      "name": "El General"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11903",
+      "name": "Daniel Flores"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11904",
+      "name": "Rivas"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11905",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11906",
+      "name": "Platanares"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11907",
+      "name": "Pejivalle"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11908",
+      "name": "Cajón"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11909",
+      "name": "Barú"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11910",
+      "name": "Río Nuevo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11911",
+      "name": "Páramo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "119",
+      "name": "Pérez Zeledón"
+    },
+    "district": {
+      "code": "11912",
+      "name": "La Amistad"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12001",
+      "name": "San Pablo"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12002",
+      "name": "San Andrés"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12003",
+      "name": "Llano Bonito"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12004",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12005",
+      "name": "Santa Cruz"
+    }
+  },
+  {
+    "province": {
+      "code": "1",
+      "name": "San José"
+    },
+    "canton": {
+      "code": "120",
+      "name": "León Cortés Castro"
+    },
+    "district": {
+      "code": "12006",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20101",
+      "name": "Alajuela"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20102",
+      "name": "San José"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20103",
+      "name": "Carrizal"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20104",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20105",
+      "name": "Guácima"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20106",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20107",
+      "name": "Sabanilla"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20108",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20109",
+      "name": "Río Segundo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20110",
+      "name": "Desamparados"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20111",
+      "name": "Turrúcares"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20112",
+      "name": "Tambor"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20113",
+      "name": "Garita"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "201",
+      "name": "Alajuela"
+    },
+    "district": {
+      "code": "20114",
+      "name": "Sarapiquí"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20201",
+      "name": "San Ramón"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20202",
+      "name": "Santiago"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20203",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20204",
+      "name": "Piedades Norte"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20205",
+      "name": "Piedades Sur"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20206",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20207",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20208",
+      "name": "Ángeles"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20209",
+      "name": "Alfaro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20210",
+      "name": "Volio"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20211",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20212",
+      "name": "Zapotal"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20213",
+      "name": "Peñas Blancas"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "202",
+      "name": "San Ramón"
+    },
+    "district": {
+      "code": "20214",
+      "name": "San Lorenzo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20301",
+      "name": "Grecia"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20302",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20303",
+      "name": "San José"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20304",
+      "name": "San Roque"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20305",
+      "name": "Tacares"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20307",
+      "name": "Puente de Piedra"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "203",
+      "name": "Grecia"
+    },
+    "district": {
+      "code": "20308",
+      "name": "Bolivar"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "204",
+      "name": "San Mateo"
+    },
+    "district": {
+      "code": "20401",
+      "name": "San Mateo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "204",
+      "name": "San Mateo"
+    },
+    "district": {
+      "code": "20402",
+      "name": "Desmonte"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "204",
+      "name": "San Mateo"
+    },
+    "district": {
+      "code": "20403",
+      "name": "Jesús María"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "204",
+      "name": "San Mateo"
+    },
+    "district": {
+      "code": "20404",
+      "name": "Labrador"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20501",
+      "name": "Atenas"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20502",
+      "name": "Jesús"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20503",
+      "name": "Mercedes"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20504",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20505",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20506",
+      "name": "San José"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20507",
+      "name": "Santa Eulalia"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "205",
+      "name": "Atenas"
+    },
+    "district": {
+      "code": "20508",
+      "name": "Escobal"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20601",
+      "name": "Naranjo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20602",
+      "name": "San Miguel"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20603",
+      "name": "San José"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20604",
+      "name": "Cirrí Sur"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20605",
+      "name": "San Jerónimo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20606",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20607",
+      "name": "El Rosario"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "206",
+      "name": "Naranjo"
+    },
+    "district": {
+      "code": "20608",
+      "name": "Palmitos"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20701",
+      "name": "Palmares"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20702",
+      "name": "Zaragoza"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20703",
+      "name": "Buenos Aires"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20704",
+      "name": "Santiago"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20705",
+      "name": "Candelaria"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20706",
+      "name": "Esquipulas"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "207",
+      "name": "Palmares"
+    },
+    "district": {
+      "code": "20707",
+      "name": "La Granja"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "208",
+      "name": "Poás"
+    },
+    "district": {
+      "code": "20801",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "208",
+      "name": "Poás"
+    },
+    "district": {
+      "code": "20802",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "208",
+      "name": "Poás"
+    },
+    "district": {
+      "code": "20803",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "208",
+      "name": "Poás"
+    },
+    "district": {
+      "code": "20804",
+      "name": "Carrillos"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "208",
+      "name": "Poás"
+    },
+    "district": {
+      "code": "20805",
+      "name": "Sabana Redonda"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "209",
+      "name": "Orotina"
+    },
+    "district": {
+      "code": "20901",
+      "name": "Orotina"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "209",
+      "name": "Orotina"
+    },
+    "district": {
+      "code": "20902",
+      "name": "El Mastate"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "209",
+      "name": "Orotina"
+    },
+    "district": {
+      "code": "20903",
+      "name": "Hacienda Vieja"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "209",
+      "name": "Orotina"
+    },
+    "district": {
+      "code": "20904",
+      "name": "Coyolar"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "209",
+      "name": "Orotina"
+    },
+    "district": {
+      "code": "20905",
+      "name": "La Ceiba"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21001",
+      "name": "Quesada"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21002",
+      "name": "Florencia"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21003",
+      "name": "Buenavista"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21004",
+      "name": "Aguas Zarcas"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21005",
+      "name": "Venecia"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21006",
+      "name": "Pital"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21007",
+      "name": "La Fortuna"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21008",
+      "name": "La Tigra"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21009",
+      "name": "La Palmera"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21010",
+      "name": "Venado"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21011",
+      "name": "Cutris"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21012",
+      "name": "Monterrey"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "210",
+      "name": "San Carlos"
+    },
+    "district": {
+      "code": "21013",
+      "name": "Pocosol"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21101",
+      "name": "Zarcero"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21102",
+      "name": "Laguna"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21103",
+      "name": "Tapesco"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21104",
+      "name": "Guadalupe"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21105",
+      "name": "Palmira"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21106",
+      "name": "Zapote"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "211",
+      "name": "Zarcero"
+    },
+    "district": {
+      "code": "21107",
+      "name": "Brisas"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "212",
+      "name": "Sarchí"
+    },
+    "district": {
+      "code": "21201",
+      "name": "Sarchí Norte"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "212",
+      "name": "Sarchí"
+    },
+    "district": {
+      "code": "21202",
+      "name": "Sarchí Sur"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "212",
+      "name": "Sarchí"
+    },
+    "district": {
+      "code": "21203",
+      "name": "Toro Amarillo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "212",
+      "name": "Sarchí"
+    },
+    "district": {
+      "code": "21204",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "212",
+      "name": "Sarchí"
+    },
+    "district": {
+      "code": "21205",
+      "name": "Rodríguez"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21301",
+      "name": "Upala"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21302",
+      "name": "Aguas Claras"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21303",
+      "name": "San José O Pizote"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21304",
+      "name": "Bijagua"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21305",
+      "name": "Delicias"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21306",
+      "name": "Dos Ríos"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21307",
+      "name": "Yolillal"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "213",
+      "name": "Upala"
+    },
+    "district": {
+      "code": "21308",
+      "name": "Canalete"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "214",
+      "name": "Los Chiles"
+    },
+    "district": {
+      "code": "21401",
+      "name": "Los Chiles"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "214",
+      "name": "Los Chiles"
+    },
+    "district": {
+      "code": "21402",
+      "name": "Caño Negro"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "214",
+      "name": "Los Chiles"
+    },
+    "district": {
+      "code": "21403",
+      "name": "El Amparo"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "214",
+      "name": "Los Chiles"
+    },
+    "district": {
+      "code": "21404",
+      "name": "San Jorge"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "215",
+      "name": "Guatuso"
+    },
+    "district": {
+      "code": "21501",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "215",
+      "name": "Guatuso"
+    },
+    "district": {
+      "code": "21502",
+      "name": "Buenavista"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "215",
+      "name": "Guatuso"
+    },
+    "district": {
+      "code": "21503",
+      "name": "Cote"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "215",
+      "name": "Guatuso"
+    },
+    "district": {
+      "code": "21504",
+      "name": "Katira"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "216",
+      "name": "Río Cuarto"
+    },
+    "district": {
+      "code": "21601",
+      "name": "Río Cuarto"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "216",
+      "name": "Río Cuarto"
+    },
+    "district": {
+      "code": "21602",
+      "name": "Santa Rita"
+    }
+  },
+  {
+    "province": {
+      "code": "2",
+      "name": "Alajuela"
+    },
+    "canton": {
+      "code": "216",
+      "name": "Río Cuarto"
+    },
+    "district": {
+      "code": "21603",
+      "name": "Santa Isabel"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30101",
+      "name": "Oriental"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30102",
+      "name": "Occidental"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30103",
+      "name": "Carmen"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30104",
+      "name": "San Nicolás"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30105",
+      "name": "Aguacaliente o San Francisco"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30106",
+      "name": "Guadalupe o Arenilla"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30107",
+      "name": "Corralillo"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30108",
+      "name": "Tierra Blanca"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30109",
+      "name": "Dulce Nombre"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30110",
+      "name": "Llano Grande"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "301",
+      "name": "Cartago"
+    },
+    "district": {
+      "code": "30111",
+      "name": "Quebradilla"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30201",
+      "name": "Paraíso"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30202",
+      "name": "Santiago"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30203",
+      "name": "Orosi"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30204",
+      "name": "Cachí"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30205",
+      "name": "Llanos de Santa Lucía"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "302",
+      "name": "Paraíso"
+    },
+    "district": {
+      "code": "30206",
+      "name": "Birrisito"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30301",
+      "name": "Tres Ríos"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30302",
+      "name": "San Diego"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30303",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30304",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30305",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30306",
+      "name": "Dulce Nombre"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30307",
+      "name": "San Ramón"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "303",
+      "name": "La Unión"
+    },
+    "district": {
+      "code": "30308",
+      "name": "Río Azul"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "304",
+      "name": "Jiménez"
+    },
+    "district": {
+      "code": "30401",
+      "name": "Juan Viñas"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "304",
+      "name": "Jiménez"
+    },
+    "district": {
+      "code": "30402",
+      "name": "Tucurrique"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "304",
+      "name": "Jiménez"
+    },
+    "district": {
+      "code": "30403",
+      "name": "Pejibaye"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "304",
+      "name": "Jiménez"
+    },
+    "district": {
+      "code": "30404",
+      "name": "La Victoria"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30501",
+      "name": "Turrialba"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30502",
+      "name": "La Suiza"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30503",
+      "name": "Peralta"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30504",
+      "name": "Santa Cruz"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30505",
+      "name": "Santa Teresita"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30506",
+      "name": "Pavones"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30507",
+      "name": "Tuis"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30508",
+      "name": "Tayutic"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30509",
+      "name": "Santa Rosa"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30510",
+      "name": "Tres Equis"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30511",
+      "name": "La Isabel"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "305",
+      "name": "Turrialba"
+    },
+    "district": {
+      "code": "30512",
+      "name": "Chirripó"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "306",
+      "name": "Alvarado"
+    },
+    "district": {
+      "code": "30601",
+      "name": "Pacayas"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "306",
+      "name": "Alvarado"
+    },
+    "district": {
+      "code": "30602",
+      "name": "Cervantes"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "306",
+      "name": "Alvarado"
+    },
+    "district": {
+      "code": "30603",
+      "name": "Capellades"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "307",
+      "name": "Oreamuno"
+    },
+    "district": {
+      "code": "30701",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "307",
+      "name": "Oreamuno"
+    },
+    "district": {
+      "code": "30702",
+      "name": "Cot"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "307",
+      "name": "Oreamuno"
+    },
+    "district": {
+      "code": "30703",
+      "name": "Potrero Cerrado"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "307",
+      "name": "Oreamuno"
+    },
+    "district": {
+      "code": "30704",
+      "name": "Cipreses"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "307",
+      "name": "Oreamuno"
+    },
+    "district": {
+      "code": "30705",
+      "name": "Santa Rosa"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "308",
+      "name": "El Guarco"
+    },
+    "district": {
+      "code": "30801",
+      "name": "El Tejar"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "308",
+      "name": "El Guarco"
+    },
+    "district": {
+      "code": "30802",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "308",
+      "name": "El Guarco"
+    },
+    "district": {
+      "code": "30803",
+      "name": "Tobosi"
+    }
+  },
+  {
+    "province": {
+      "code": "3",
+      "name": "Cartago"
+    },
+    "canton": {
+      "code": "308",
+      "name": "El Guarco"
+    },
+    "district": {
+      "code": "30804",
+      "name": "Patio de Agua"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "401",
+      "name": "Heredia"
+    },
+    "district": {
+      "code": "40101",
+      "name": "Heredia"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "401",
+      "name": "Heredia"
+    },
+    "district": {
+      "code": "40102",
+      "name": "Mercedes"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "401",
+      "name": "Heredia"
+    },
+    "district": {
+      "code": "40103",
+      "name": "San Francisco"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "401",
+      "name": "Heredia"
+    },
+    "district": {
+      "code": "40104",
+      "name": "Ulloa"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "401",
+      "name": "Heredia"
+    },
+    "district": {
+      "code": "40105",
+      "name": "Varablanca"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40201",
+      "name": "Barva"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40202",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40203",
+      "name": "San Pablo"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40204",
+      "name": "San Roque"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40205",
+      "name": "Santa Lucía"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40206",
+      "name": "San José de la Montaña"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "402",
+      "name": "Barva"
+    },
+    "district": {
+      "code": "40207",
+      "name": "Puente Salas"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40301",
+      "name": "Santo Domingo"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40302",
+      "name": "San Vicente"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40303",
+      "name": "San Miguel"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40304",
+      "name": "Paracito"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40305",
+      "name": "Santo Tomás"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40306",
+      "name": "Santa Rosa"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40307",
+      "name": "Tures"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "403",
+      "name": "Santo Domingo"
+    },
+    "district": {
+      "code": "40308",
+      "name": "Pará"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40401",
+      "name": "Santa Bárbara"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40402",
+      "name": "San Pedro"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40403",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40404",
+      "name": "Jesús"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40405",
+      "name": "Santo Domingo"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "404",
+      "name": "Santa Bárbara"
+    },
+    "district": {
+      "code": "40406",
+      "name": "Purabá"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "405",
+      "name": "San Rafael"
+    },
+    "district": {
+      "code": "40501",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "405",
+      "name": "San Rafael"
+    },
+    "district": {
+      "code": "40502",
+      "name": "San Josecito"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "405",
+      "name": "San Rafael"
+    },
+    "district": {
+      "code": "40503",
+      "name": "Santiago"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "405",
+      "name": "San Rafael"
+    },
+    "district": {
+      "code": "40504",
+      "name": "Ángeles"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "405",
+      "name": "San Rafael"
+    },
+    "district": {
+      "code": "40505",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "406",
+      "name": "San Isidro"
+    },
+    "district": {
+      "code": "40601",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "406",
+      "name": "San Isidro"
+    },
+    "district": {
+      "code": "40602",
+      "name": "San José"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "406",
+      "name": "San Isidro"
+    },
+    "district": {
+      "code": "40603",
+      "name": "Concepción"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "406",
+      "name": "San Isidro"
+    },
+    "district": {
+      "code": "40604",
+      "name": "San Francisco"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "407",
+      "name": "Belén"
+    },
+    "district": {
+      "code": "40701",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "407",
+      "name": "Belén"
+    },
+    "district": {
+      "code": "40702",
+      "name": "La Ribera"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "407",
+      "name": "Belén"
+    },
+    "district": {
+      "code": "40703",
+      "name": "La Asunción"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "408",
+      "name": "Flores"
+    },
+    "district": {
+      "code": "40801",
+      "name": "San Joaquín"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "408",
+      "name": "Flores"
+    },
+    "district": {
+      "code": "40802",
+      "name": "Barrantes"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "408",
+      "name": "Flores"
+    },
+    "district": {
+      "code": "40803",
+      "name": "Llorente"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "409",
+      "name": "San Pablo"
+    },
+    "district": {
+      "code": "40901",
+      "name": "San Pablo"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "409",
+      "name": "San Pablo"
+    },
+    "district": {
+      "code": "40902",
+      "name": "Rincón de Sabanilla"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "410",
+      "name": "Sarapiquí"
+    },
+    "district": {
+      "code": "41001",
+      "name": "Puerto Viejo"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "410",
+      "name": "Sarapiquí"
+    },
+    "district": {
+      "code": "41002",
+      "name": "La Virgen"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "410",
+      "name": "Sarapiquí"
+    },
+    "district": {
+      "code": "41003",
+      "name": "Las Horquetas"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "410",
+      "name": "Sarapiquí"
+    },
+    "district": {
+      "code": "41004",
+      "name": "Llanuras del Gaspar"
+    }
+  },
+  {
+    "province": {
+      "code": "4",
+      "name": "Heredia"
+    },
+    "canton": {
+      "code": "410",
+      "name": "Sarapiquí"
+    },
+    "district": {
+      "code": "41005",
+      "name": "Cureña"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "501",
+      "name": "Liberia"
+    },
+    "district": {
+      "code": "50101",
+      "name": "Liberia"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "501",
+      "name": "Liberia"
+    },
+    "district": {
+      "code": "50102",
+      "name": "Cañas Dulces"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "501",
+      "name": "Liberia"
+    },
+    "district": {
+      "code": "50103",
+      "name": "Mayorga"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "501",
+      "name": "Liberia"
+    },
+    "district": {
+      "code": "50104",
+      "name": "Nacascolo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "501",
+      "name": "Liberia"
+    },
+    "district": {
+      "code": "50105",
+      "name": "Curubandé"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50201",
+      "name": "Nicoya"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50202",
+      "name": "Mansión"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50203",
+      "name": "San Antonio"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50204",
+      "name": "Quebrada Honda"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50205",
+      "name": "Sámara"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50206",
+      "name": "Nosara"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "502",
+      "name": "Nicoya"
+    },
+    "district": {
+      "code": "50207",
+      "name": "Belén de Nosarita"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50301",
+      "name": "Santa Cruz"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50302",
+      "name": "Bolsón"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50303",
+      "name": "Veintisiete de Abril"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50304",
+      "name": "Tempate"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50305",
+      "name": "Cartagena"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50306",
+      "name": "Cuajiniquil"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50307",
+      "name": "Diriá"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50308",
+      "name": "Cabo Velas"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "503",
+      "name": "Santa Cruz"
+    },
+    "district": {
+      "code": "50309",
+      "name": "Tamarindo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "504",
+      "name": "Bagaces"
+    },
+    "district": {
+      "code": "50401",
+      "name": "Bagaces"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "504",
+      "name": "Bagaces"
+    },
+    "district": {
+      "code": "50402",
+      "name": "La Fortuna"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "504",
+      "name": "Bagaces"
+    },
+    "district": {
+      "code": "50403",
+      "name": "Mogote"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "504",
+      "name": "Bagaces"
+    },
+    "district": {
+      "code": "50404",
+      "name": "Río Naranjo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "504",
+      "name": "Bagaces"
+    },
+    "district": {
+      "code": "50405",
+      "name": "Pijije"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "505",
+      "name": "Carrillo"
+    },
+    "district": {
+      "code": "50501",
+      "name": "Filadelfia"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "505",
+      "name": "Carrillo"
+    },
+    "district": {
+      "code": "50502",
+      "name": "Palmira"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "505",
+      "name": "Carrillo"
+    },
+    "district": {
+      "code": "50503",
+      "name": "Sardinal"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "505",
+      "name": "Carrillo"
+    },
+    "district": {
+      "code": "50504",
+      "name": "Belén"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "506",
+      "name": "Cañas"
+    },
+    "district": {
+      "code": "50601",
+      "name": "Cañas"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "506",
+      "name": "Cañas"
+    },
+    "district": {
+      "code": "50602",
+      "name": "Palmira"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "506",
+      "name": "Cañas"
+    },
+    "district": {
+      "code": "50603",
+      "name": "San Miguel"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "506",
+      "name": "Cañas"
+    },
+    "district": {
+      "code": "50604",
+      "name": "Bebedero"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "506",
+      "name": "Cañas"
+    },
+    "district": {
+      "code": "50605",
+      "name": "Porozal"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "507",
+      "name": "Abangares"
+    },
+    "district": {
+      "code": "50701",
+      "name": "Las Juntas"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "507",
+      "name": "Abangares"
+    },
+    "district": {
+      "code": "50702",
+      "name": "Sierra"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "507",
+      "name": "Abangares"
+    },
+    "district": {
+      "code": "50703",
+      "name": "San Juan"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "507",
+      "name": "Abangares"
+    },
+    "district": {
+      "code": "50704",
+      "name": "Colorado"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50801",
+      "name": "Tilarán"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50802",
+      "name": "Quebrada Grande"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50803",
+      "name": "Tronadora"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50804",
+      "name": "Santa Rosa"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50805",
+      "name": "Líbano"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50806",
+      "name": "Tierras Morenas"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50807",
+      "name": "Arenal"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "508",
+      "name": "Tilarán"
+    },
+    "district": {
+      "code": "50808",
+      "name": "Cabeceras"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50901",
+      "name": "Carmona"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50902",
+      "name": "Santa Rita"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50903",
+      "name": "Zapotal"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50904",
+      "name": "San Pablo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50905",
+      "name": "Porvenir"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "509",
+      "name": "Nandayure"
+    },
+    "district": {
+      "code": "50906",
+      "name": "Bejuco"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "510",
+      "name": "La Cruz"
+    },
+    "district": {
+      "code": "51001",
+      "name": "La Cruz"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "510",
+      "name": "La Cruz"
+    },
+    "district": {
+      "code": "51002",
+      "name": "Santa Cecilia"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "510",
+      "name": "La Cruz"
+    },
+    "district": {
+      "code": "51003",
+      "name": "La Garita"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "510",
+      "name": "La Cruz"
+    },
+    "district": {
+      "code": "51004",
+      "name": "Santa Elena"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "511",
+      "name": "Hojancha"
+    },
+    "district": {
+      "code": "51101",
+      "name": "Hojancha"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "511",
+      "name": "Hojancha"
+    },
+    "district": {
+      "code": "51102",
+      "name": "Monte Romo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "511",
+      "name": "Hojancha"
+    },
+    "district": {
+      "code": "51103",
+      "name": "Puerto Carrillo"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "511",
+      "name": "Hojancha"
+    },
+    "district": {
+      "code": "51104",
+      "name": "Huacas"
+    }
+  },
+  {
+    "province": {
+      "code": "5",
+      "name": "Guanacaste"
+    },
+    "canton": {
+      "code": "511",
+      "name": "Hojancha"
+    },
+    "district": {
+      "code": "51105",
+      "name": "Matambú"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60101",
+      "name": "Puntarenas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60102",
+      "name": "Pitahaya"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60103",
+      "name": "Chomes"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60104",
+      "name": "Lepanto"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60105",
+      "name": "Paquera"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60106",
+      "name": "Manzanillo"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60107",
+      "name": "Guacimal"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60108",
+      "name": "Barranca"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60110",
+      "name": "Isla del Coco"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60111",
+      "name": "Cóbano"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60112",
+      "name": "Chacarita"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60113",
+      "name": "Chira"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60114",
+      "name": "Acapulco"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60115",
+      "name": "El Roble"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "601",
+      "name": "Puntarenas"
+    },
+    "district": {
+      "code": "60116",
+      "name": "Arancibia"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60201",
+      "name": "Espíritu Santo"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60202",
+      "name": "San Juan Grande"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60203",
+      "name": "Macacona"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60204",
+      "name": "San Rafael"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60205",
+      "name": "San Jerónimo"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "602",
+      "name": "Esparza"
+    },
+    "district": {
+      "code": "60206",
+      "name": "Caldera"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60301",
+      "name": "Buenos Aires"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60302",
+      "name": "Volcán"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60303",
+      "name": "Potrero Grande"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60304",
+      "name": "Boruca"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60305",
+      "name": "Pilas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60306",
+      "name": "Colinas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60307",
+      "name": "Chánguena"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60308",
+      "name": "Biolley"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60309",
+      "name": "Brunka"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "603",
+      "name": "Buenos Aires"
+    },
+    "district": {
+      "code": "60310",
+      "name": "Cabagra"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "604",
+      "name": "Montes de Oro"
+    },
+    "district": {
+      "code": "60401",
+      "name": "Miramar"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "604",
+      "name": "Montes de Oro"
+    },
+    "district": {
+      "code": "60402",
+      "name": "La Unión"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "604",
+      "name": "Montes de Oro"
+    },
+    "district": {
+      "code": "60403",
+      "name": "San Isidro"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60501",
+      "name": "Puerto Cortés"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60502",
+      "name": "Palmar"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60503",
+      "name": "Sierpe"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60504",
+      "name": "Bahía Ballena"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60505",
+      "name": "Piedras Blancas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "605",
+      "name": "Osa"
+    },
+    "district": {
+      "code": "60506",
+      "name": "Bahía Drake"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "606",
+      "name": "Quepos"
+    },
+    "district": {
+      "code": "60601",
+      "name": "Quepos"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "606",
+      "name": "Quepos"
+    },
+    "district": {
+      "code": "60602",
+      "name": "Savegre"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "606",
+      "name": "Quepos"
+    },
+    "district": {
+      "code": "60603",
+      "name": "Naranjito"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "607",
+      "name": "Golfito"
+    },
+    "district": {
+      "code": "60701",
+      "name": "Golfito"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "607",
+      "name": "Golfito"
+    },
+    "district": {
+      "code": "60703",
+      "name": "Guaycará"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "607",
+      "name": "Golfito"
+    },
+    "district": {
+      "code": "60704",
+      "name": "Pavón"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60801",
+      "name": "San Vito"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60802",
+      "name": "Sabalito"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60803",
+      "name": "Aguabuena"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60804",
+      "name": "Limoncito"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60805",
+      "name": "Pittier"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "608",
+      "name": "Coto Brus"
+    },
+    "district": {
+      "code": "60806",
+      "name": "Gutiérrez Braun"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "609",
+      "name": "Parrita"
+    },
+    "district": {
+      "code": "60901",
+      "name": "Parrita"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "610",
+      "name": "Corredores"
+    },
+    "district": {
+      "code": "61001",
+      "name": "Corredor"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "610",
+      "name": "Corredores"
+    },
+    "district": {
+      "code": "61002",
+      "name": "La Cuesta"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "610",
+      "name": "Corredores"
+    },
+    "district": {
+      "code": "61003",
+      "name": "Canoas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "610",
+      "name": "Corredores"
+    },
+    "district": {
+      "code": "61004",
+      "name": "Laurel"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "611",
+      "name": "Garabito"
+    },
+    "district": {
+      "code": "61101",
+      "name": "Jacó"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "611",
+      "name": "Garabito"
+    },
+    "district": {
+      "code": "61102",
+      "name": "Tárcoles"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "611",
+      "name": "Garabito"
+    },
+    "district": {
+      "code": "61103",
+      "name": "Lagunillas"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "612",
+      "name": "Monteverde"
+    },
+    "district": {
+      "code": "61201",
+      "name": "Monteverde"
+    }
+  },
+  {
+    "province": {
+      "code": "6",
+      "name": "Puntarenas"
+    },
+    "canton": {
+      "code": "613",
+      "name": "Puerto Jiménez"
+    },
+    "district": {
+      "code": "61301",
+      "name": "Puerto Jiménez"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "701",
+      "name": "Limón"
+    },
+    "district": {
+      "code": "70101",
+      "name": "Limón"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "701",
+      "name": "Limón"
+    },
+    "district": {
+      "code": "70102",
+      "name": "Valle La Estrella"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "701",
+      "name": "Limón"
+    },
+    "district": {
+      "code": "70103",
+      "name": "Río Blanco"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "701",
+      "name": "Limón"
+    },
+    "district": {
+      "code": "70104",
+      "name": "Matama"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70201",
+      "name": "Guápiles"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70202",
+      "name": "Jiménez"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70203",
+      "name": "Rita"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70204",
+      "name": "Roxana"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70205",
+      "name": "Cariari"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70206",
+      "name": "Colorado"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "702",
+      "name": "Pococí"
+    },
+    "district": {
+      "code": "70207",
+      "name": "La Colonia"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70301",
+      "name": "Siquirres"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70302",
+      "name": "Pacuarito"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70303",
+      "name": "Florida"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70304",
+      "name": "Germania"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70305",
+      "name": "El Cairo"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70306",
+      "name": "Alegría"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "703",
+      "name": "Siquirres"
+    },
+    "district": {
+      "code": "70307",
+      "name": "Reventazón"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "704",
+      "name": "Talamanca"
+    },
+    "district": {
+      "code": "70401",
+      "name": "Bratsi"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "704",
+      "name": "Talamanca"
+    },
+    "district": {
+      "code": "70402",
+      "name": "Sixaola"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "704",
+      "name": "Talamanca"
+    },
+    "district": {
+      "code": "70403",
+      "name": "Cahuita"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "704",
+      "name": "Talamanca"
+    },
+    "district": {
+      "code": "70404",
+      "name": "Telire"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "705",
+      "name": "Matina"
+    },
+    "district": {
+      "code": "70501",
+      "name": "Matina"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "705",
+      "name": "Matina"
+    },
+    "district": {
+      "code": "70502",
+      "name": "Batán"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "705",
+      "name": "Matina"
+    },
+    "district": {
+      "code": "70503",
+      "name": "Carrandí"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "706",
+      "name": "Guácimo"
+    },
+    "district": {
+      "code": "70601",
+      "name": "Guácimo"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "706",
+      "name": "Guácimo"
+    },
+    "district": {
+      "code": "70602",
+      "name": "Mercedes"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "706",
+      "name": "Guácimo"
+    },
+    "district": {
+      "code": "70603",
+      "name": "Pocora"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "706",
+      "name": "Guácimo"
+    },
+    "district": {
+      "code": "70604",
+      "name": "Río Jiménez"
+    }
+  },
+  {
+    "province": {
+      "code": "7",
+      "name": "Limón"
+    },
+    "canton": {
+      "code": "706",
+      "name": "Guácimo"
+    },
+    "district": {
+      "code": "70605",
+      "name": "Duacarí"
+    }
+  }
+]

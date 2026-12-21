@@ -9,3 +9,7 @@ Auth emite JWT vinculados a la sesión. Passport obtiene la identidad y el rol a
 PasswordRecoveryService depende de un contrato de entrega. Auth conecta ese contrato con MailModule, que exporta MailService y encapsula Nodemailer detrás de un transporte inyectable. Las plantillas son funciones TypeScript compiladas en la aplicación. El adaptador SMTP se habilita por configuración. El adaptador de pruebas en memoria se conserva para aislar el ciclo de credenciales de fallos de transporte.
 
 La solicitud de recuperación reserva una plaza en un grupo de hasta 32 trabajos por proceso y devuelve 202 vacío antes de buscar la cuenta. La persistencia del hash precede al envío. Si el proceso se interrumpe, puede perder trabajo aceptado. El envío no tiene reintentos automáticos. La futura entrega durable debe evaluar una cola con transactional outbox, deduplicación y protección de secretos de recuperación.
+
+## Gestión de usuarios v0.3.0
+
+Consulta [arquitectura y diagramas](USER_MANAGEMENT_ARCHITECTURE.md) para dependencias entre módulos, bloqueos y el flujo de verificación.

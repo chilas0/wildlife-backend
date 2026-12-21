@@ -1,0 +1,12 @@
+import { BadRequestException, Injectable, PipeTransform } from '@nestjs/common';
+
+@Injectable()
+export class PositiveIdPipe implements PipeTransform<string, number> {
+  transform(value: string): number {
+    const id = Number(value);
+    if (!/^[1-9]\d*$/.test(value) || id > 2147483647) {
+      throw new BadRequestException('Invalid identifier');
+    }
+    return id;
+  }
+}

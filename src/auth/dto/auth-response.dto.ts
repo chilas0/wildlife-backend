@@ -9,6 +9,8 @@ export class AuthenticatedUser {
 }
 
 export class RegistrationResponse {
+  readonly emailVerified = false;
+  readonly message = 'EMAIL_VERIFICATION_REQUIRED';
   constructor(
     readonly id: number,
     readonly email: string,

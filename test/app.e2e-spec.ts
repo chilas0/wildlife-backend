@@ -104,6 +104,29 @@ describe('Public HTTP boundary', () => {
       .expect(400);
   });
 
+  it('requires a session for personal data and disables caching', async () => {
+    await request(app.getHttpServer())
+      .get('/users/me')
+      .expect(401)
+      .expect('Cache-Control', 'no-store');
+    await request(app.getHttpServer()).get('/users/me/addresses').expect(401);
+  });
+
+  it('returns a generic resend response and limits the route by IP', async () => {
+    for (let index = 0; index < 5; index++) {
+      await request(app.getHttpServer())
+        .post('/auth/email/resend')
+        .send({ email: 'missing@example.test' })
+        .expect(202)
+        .expect({ message: 'EMAIL_VERIFICATION_REQUEST_PROCESSED' });
+    }
+    await request(app.getHttpServer())
+      .post('/auth/email/resend')
+      .send({ email: 'another@example.test' })
+      .expect(429)
+      .expect('Retry-After', /^\d+$/);
+  });
+
   it('keeps recovery unavailable when a delivery adapter has not been configured', async () => {
     await request(app.getHttpServer())
       .post('/auth/password/forgot')

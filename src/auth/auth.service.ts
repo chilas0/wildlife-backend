@@ -1,5 +1,6 @@
 import {
   ConflictException,
+  ForbiddenException,
   Injectable,
   UnauthorizedException,
 } from '@nestjs/common';
@@ -14,6 +15,9 @@ import { LoginDto } from './dto/login.dto';
 import { RefreshTokenDto } from './dto/refresh-token.dto';
 import { RegisterDto } from './dto/register.dto';
 
+import { EmailVerificationService } from './email-verification.service';
+import { revokeSessions } from './verification-state';
+
 const fallbackPassword = bcrypt.hash(randomBytes(32).toString('hex'), 12);
 
 function hashToken(token: string): string {
@@ -26,15 +30,33 @@ export class AuthService {
     private readonly prisma: PrismaService,
     private readonly jwt: JwtService,
     private readonly config: AppConfig,
+    private readonly verification: EmailVerificationService,
   ) {}
 
   async register(dto: RegisterDto): Promise<RegistrationResponse> {
     const password = await bcrypt.hash(dto.password, 12);
+    const { firstName, lastName, phone, preferredLanguage, preferredCurrency } =
+      dto;
+    const profile = {
+      firstName,
+      lastName,
+      phone,
+      preferredLanguage,
+      preferredCurrency,
+    };
+    const { token, data } = this.verification.issue();
     try {
       const user = await this.prisma.user.create({
-        data: { email: dto.email, password, role: Role.CLIENT },
+        data: {
+          email: dto.email,
+          password,
+          role: Role.CLIENT,
+          profile: { create: profile },
+          verificationTokens: { create: data },
+        },
         select: { id: true, email: true },
       });
+      await this.verification.send(user.email, token, profile);
       return new RegistrationResponse(user.id, user.email);
     } catch (error) {
       if (
@@ -50,7 +72,12 @@ export class AuthService {
   async login(dto: LoginDto): Promise<TokenResponse> {
     const user = await this.prisma.user.findUnique({
       where: { email: dto.email },
-      select: { id: true, isActive: true, password: true },
+      select: {
+        id: true,
+        isActive: true,
+        password: true,
+        emailVerifiedAt: true,
+      },
     });
     const valid = await bcrypt.compare(
       dto.password,
@@ -60,10 +87,17 @@ export class AuthService {
       throw new UnauthorizedException('Invalid credentials');
     }
 
+    if (!user.emailVerifiedAt) {
+      throw new ForbiddenException({
+        code: 'EMAIL_NOT_VERIFIED',
+        message: 'Email verification required',
+      });
+    }
+
     const refreshToken = randomBytes(32).toString('hex');
     const session = await this.prisma.$transaction(async (tx) => {
       const current = await tx.$queryRaw<{ id: number }[]>(
-        Prisma.sql`SELECT "id" FROM "User" WHERE "id" = ${user.id} AND "isActive" AND "password" = ${user.password} FOR UPDATE`,
+        Prisma.sql`SELECT "id" FROM "User" WHERE "id" = ${user.id} AND "isActive" AND "emailVerifiedAt" IS NOT NULL AND "password" = ${user.password} FOR UPDATE`,
       );
       if (current.length !== 1) {
         throw new UnauthorizedException('Invalid credentials');
@@ -98,7 +132,7 @@ export class AuthService {
         id: session.id,
         refreshTokenHash: currentHash,
         expiresAt: { gt: new Date() },
-        user: { isActive: true },
+        user: { isActive: true, emailVerifiedAt: { not: null } },
       },
       data: { refreshTokenHash: hashToken(refreshToken) },
     });
@@ -109,11 +143,7 @@ export class AuthService {
   }
 
   async revokeSessions(userId: number, sessionId?: number): Promise<void> {
-    const now = new Date();
-    await this.prisma.authSession.updateMany({
-      where: { id: sessionId, userId, expiresAt: { gt: now } },
-      data: { expiresAt: now },
-    });
+    await revokeSessions(this.prisma, userId, new Date(), sessionId);
   }
 
   private issueTokens(

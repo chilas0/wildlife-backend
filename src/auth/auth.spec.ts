@@ -11,6 +11,7 @@ import { configureHttp } from '../common/http/configure-http';
 import { AppConfig } from '../config/app.config';
 import { PrismaService } from '../prisma/prisma.service';
 import { AuthController } from './auth.controller';
+import { EmailVerificationService } from './email-verification.service';
 import { AuthService } from './auth.service';
 import { JwtStrategy } from './jwt.strategy';
 
@@ -22,6 +23,7 @@ describe('Authentication response contracts', () => {
     email: 'customer@example.test',
     role: Role.CLIENT,
     isActive: true,
+    emailVerifiedAt: new Date(),
     password: '',
     refreshTokenHash: 'internal fixture',
     internalFlag: true,
@@ -60,6 +62,13 @@ describe('Authentication response contracts', () => {
       controllers: [AuthController],
       providers: [
         AuthService,
+        {
+          provide: EmailVerificationService,
+          useValue: {
+            issue: () => ({ token: 'fixture', data: {} }),
+            send: jest.fn(),
+          },
+        },
         JwtStrategy,
         {
           provide: PrismaService,
@@ -105,13 +114,43 @@ describe('Authentication response contracts', () => {
     );
   });
 
-  it('limits registration to the account ID and email', async () => {
+  it('returns the verification requirement after registration', async () => {
     prisma.user.create.mockResolvedValueOnce(account);
     await request(app.getHttpServer())
       .post('/auth/register')
-      .send({ email: account.email, password: 'fixture-password' })
+      .send({
+        email: account.email,
+        password: 'fixture-password',
+        firstName: 'Ana',
+        lastName: 'Pérez',
+        phone: '+506 8888-8888',
+      })
       .expect(201)
-      .expect({ id: account.id, email: account.email });
+      .expect({
+        id: account.id,
+        email: account.email,
+        emailVerified: false,
+        message: 'EMAIL_VERIFICATION_REQUIRED',
+      });
+    const input = prisma.user.create.mock.calls[0]?.[0] as {
+      data: { role: Role; profile: { create: { phone: string } } };
+    };
+    expect(input.data.role).toBe(Role.CLIENT);
+    expect(input.data.profile.create.phone).toBe('+50688888888');
+  });
+
+  it('requires verification only after checking credentials', async () => {
+    prisma.user.findUnique.mockResolvedValueOnce({
+      ...account,
+      emailVerifiedAt: null,
+    });
+    await request(app.getHttpServer())
+      .post('/auth/login')
+      .send({ email: account.email, password: 'fixture-password' })
+      .expect(403)
+      .expect(({ body }) =>
+        expect((body as { code: string }).code).toBe('EMAIL_NOT_VERIFIED'),
+      );
   });
 
   it('limits login to the two contracted tokens', async () => {

@@ -20,5 +20,10 @@
     "noFallthroughCasesInSwitch": false,
     "strict": true
   },
-  "include": ["src/**/*.ts", "test/**/*.ts"]
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "prisma/**/*.ts",
+    "scripts/**/*.ts"
+  ]
 }

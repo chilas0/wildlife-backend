@@ -1,9 +1,9 @@
-﻿# Contratos HTTP de autenticación
+# Contratos HTTP de autenticación
 
 | Operación | Entrada | Éxito |
 | --- | --- | --- |
-| POST /auth/register | email y password | 201 con id y email |
-| POST /auth/login | email y password | 201 con accessToken y refreshToken |
+| POST /auth/register | firstName, lastName, phone, email, password y preferencias opcionales | 201 con id, email, emailVerified false y EMAIL_VERIFICATION_REQUIRED |
+| POST /auth/login | email y password | 201 con accessToken y refreshToken para cuentas verificadas activas. 403 EMAIL_NOT_VERIFIED después de validar credenciales |
 | POST /auth/refresh | refreshToken vigente | 200 con par de tokens rotado |
 | GET /auth/me | Bearer JWT de sesión vigente | 200 con id, email y role |
 | POST /auth/logout | Bearer JWT de sesión vigente | 204, vence esa sesión |
@@ -16,3 +16,13 @@ Los errores públicos tienen statusCode, code, message y requestId. Las cuotas d
 El contrato legible por herramientas está en [auth.openapi.json](auth.openapi.json).
 
 Los endpoints de eventos y fotos se retiraron. La recuperación requiere SMTP configurado y la migración de `PasswordReset`. Omitir `locale` conserva el contrato anterior y usa `MAIL_DEFAULT_LOCALE`. El 202 indica aceptación para procesamiento, incluso para correos desconocidos, y el cuerpo permanece vacío.
+
+## Gestión de usuarios v0.3.0
+
+Verificar con POST /auth/email/verify y token de 64 caracteres hexadecimales. Devuelve 200. Reenviar con POST /auth/email/resend y email. Devuelve 202 genérico. El registro conserva 409 para un correo duplicado. La API valida cuerpos con lista de campos permitidos.
+
+GET y PATCH /users/me devuelven perfil y preferencias personales. PATCH /users/me/password devuelve 204 y vence las sesiones. Los endpoints requieren Bearer válido. La edición directa de correo y la eliminación de cuenta quedan a cargo de soporte. El contrato de GET /auth/me permanece en id, email y role.
+
+GET /locations/provinces, GET /locations/provinces/{id}/cantons y GET /locations/cantons/{id}/districts devuelven listas públicas de id, code y name. Las rutas de /users/me/addresses admiten GET y POST en la colección, GET, PATCH y DELETE por id y PATCH por id/default. El límite de direcciones devuelve 409. Una dirección ajena devuelve 404. El valor isDefault se acepta al crear. Para cambiarla se usa la ruta /default.
+
+Consulta [OpenAPI](auth.openapi.json) y [Postman](USER_MANAGEMENT_POSTMAN.md) para campos, respuestas y ejemplos.
