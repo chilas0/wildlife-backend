@@ -11,6 +11,8 @@ import { createHash, randomBytes } from 'node:crypto';
 import { AppConfig } from '../config/app.config';
 import type { MailLocale } from '../config/mail.config';
 import { PrismaService } from '../prisma/prisma.service';
+import { lockUser } from '../prisma/lock-user';
+import { revokeSessions } from './verification-state';
 import { ResetPasswordDto } from './dto/password-recovery.dto';
 
 export const PASSWORD_RESET_DELIVERY = Symbol('password reset delivery');
@@ -60,7 +62,7 @@ export class PasswordRecoveryService {
   ): Promise<void> {
     const user = await this.prisma.user.findUnique({
       where: { email, isActive: true },
-      select: { id: true, email: true },
+      select: { id: true, email: true, password: true },
     });
     if (!user) {
       return;
@@ -71,12 +73,21 @@ export class PasswordRecoveryService {
       expiresAt: new Date(Date.now() + ttl * 1000),
       usedAt: null,
     };
-    await this.prisma.passwordReset.upsert({
-      where: { userId: user.id },
-      update: reset,
-      create: { userId: user.id, ...reset },
+    const issued = await this.prisma.$transaction(async (tx) => {
+      await lockUser(tx, user.id);
+      const current = await tx.user.findUnique({
+        where: { id: user.id, email, isActive: true, password: user.password },
+        select: { id: true },
+      });
+      if (!current) return false;
+      await tx.passwordReset.upsert({
+        where: { userId: user.id },
+        update: reset,
+        create: { userId: user.id, ...reset },
+      });
+      return true;
     });
-    await delivery.send(user.email, token, locale);
+    if (issued) await delivery.send(user.email, token, locale);
   }
 
   async reset({ token, password }: ResetPasswordDto): Promise<void> {
@@ -107,10 +118,7 @@ export class PasswordRecoveryService {
       if (user.count !== 1 || consumed.count !== 1) {
         throw new BadRequestException('Invalid reset token');
       }
-      await tx.authSession.updateMany({
-        where: { userId: reset.userId, expiresAt: { gt: now } },
-        data: { expiresAt: now },
-      });
+      await revokeSessions(tx, reset.userId, now);
     });
   }
 }

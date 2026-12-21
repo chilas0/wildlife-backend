@@ -16,6 +16,22 @@ describe('Authentication with isolated PostgreSQL', () => {
     .fn<Promise<void>, [string, string]>()
     .mockResolvedValue(undefined);
   const password = 'fixture-password';
+  const profile = {
+    firstName: 'Ana',
+    lastName: 'Pérez',
+    phone: '+50688888888',
+  };
+  const register = async (email: string) => {
+    const registered = await base()
+      .post('/auth/register')
+      .send({ ...profile, email, password })
+      .expect(201);
+    await prisma.user.update({
+      where: { email },
+      data: { emailVerifiedAt: new Date() },
+    });
+    return registered;
+  };
   const base = () => request(app.getHttpServer());
   const bearer = (token: string) => 'Bearer ' + token;
 
@@ -46,10 +62,7 @@ describe('Authentication with isolated PostgreSQL', () => {
 
   it('registers, rotates once across simultaneous requests, reloads roles and revokes access', async () => {
     const email = randomUUID() + '@example.test';
-    const registered = await base()
-      .post('/auth/register')
-      .send({ email, password })
-      .expect(201);
+    const registered = await register(email);
     const login = await base()
       .post('/auth/login')
       .send({ email, password })
@@ -86,10 +99,7 @@ describe('Authentication with isolated PostgreSQL', () => {
 
   it('rejects expired sessions and sessions of inactive accounts', async () => {
     const email = randomUUID() + '@example.test';
-    const registered = await base()
-      .post('/auth/register')
-      .send({ email, password })
-      .expect(201);
+    const registered = await register(email);
     const login = await base()
       .post('/auth/login')
       .send({ email, password })
@@ -119,7 +129,7 @@ describe('Authentication with isolated PostgreSQL', () => {
 
   it('does not revive a session when refresh races with global logout', async () => {
     const email = randomUUID() + '@example.test';
-    await base().post('/auth/register').send({ email, password }).expect(201);
+    await register(email);
     const first = await base()
       .post('/auth/login')
       .send({ email, password })
@@ -150,7 +160,7 @@ describe('Authentication with isolated PostgreSQL', () => {
 
   it('consumes recovery once and revokes existing sessions when changing the password', async () => {
     const email = randomUUID() + '@example.test';
-    await base().post('/auth/register').send({ email, password }).expect(201);
+    await register(email);
     const login = await base()
       .post('/auth/login')
       .send({ email, password })

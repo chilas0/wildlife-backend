@@ -38,17 +38,23 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
 
   afterAll(async () => app?.close());
 
-  async function readMessage(email: string) {
+  async function readMessage(email: string, subject: string) {
     for (let attempt = 0; attempt < 80; attempt += 1) {
       const response = await fetch(new URL('/api/v1/messages', api), {
         signal: AbortSignal.timeout(2_000),
       });
       if (!response.ok) throw new Error('Mailpit listing unavailable');
       const list = (await response.json()) as {
-        messages: Array<{ ID: string; To: Array<{ Address: string }> }>;
+        messages: Array<{
+          ID: string;
+          Subject: string;
+          To: Array<{ Address: string }>;
+        }>;
       };
-      const message = list.messages.find((candidate) =>
-        candidate.To.some((recipient) => recipient.Address === email),
+      const message = list.messages.find(
+        (candidate) =>
+          candidate.Subject === subject &&
+          candidate.To.some((recipient) => recipient.Address === email),
       );
       if (message) {
         const detail = await fetch(
@@ -75,7 +81,13 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
     const http = () => request(app.getHttpServer());
     await http()
       .post('/auth/register')
-      .send({ email, password: initialPassword })
+      .send({
+        firstName: 'Ana',
+        lastName: 'Pérez',
+        phone: '+50688888888',
+        email,
+        password: initialPassword,
+      })
       .expect(201);
     await http()
       .post('/auth/password/forgot')
@@ -86,7 +98,7 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
       .set('Host', 'ignored.example.test')
       .send({ email, locale: 'en' })
       .expect(202, '');
-    const message = await readMessage(email);
+    const message = await readMessage(email, 'Reset your password');
     expect(message.Subject).toBe('Reset your password');
     const link = message.Text.match(/https?:\/\/[^\s]+/)?.[0];
     const reset = new URL(link ?? '');
@@ -105,6 +117,52 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
       .post('/auth/password/reset')
       .send({ token, password })
       .expect(400);
+    await http().post('/auth/login').send({ email, password }).expect(403);
+    const verification = await readMessage(
+      email,
+      'Confirma tu correo electrónico | KOWÖ',
+    );
+    const verifyUrl = new URL(
+      verification.Text.match(/https?:\/\/[^\s]+/)?.[0] ?? '',
+    );
+    await http()
+      .post('/auth/email/verify')
+      .send({ token: verifyUrl.searchParams.get('token') })
+      .expect(200);
     await http().post('/auth/login').send({ email, password }).expect(201);
+
+    const englishEmail = randomUUID() + '@example.test';
+    await http()
+      .post('/auth/register')
+      .set('Host', 'ignored.example.test')
+      .send({
+        firstName: 'Ana',
+        lastName: 'Pérez',
+        phone: '+50688888888',
+        email: englishEmail,
+        password,
+        preferredLanguage: 'EN',
+        preferredCurrency: 'USD',
+      })
+      .expect(201);
+    const english = await readMessage(
+      englishEmail,
+      'Verify your email address | KOWÖ',
+    );
+    const englishUrl = new URL(
+      english.Text.match(/https?:\/\/[^\s]+/)?.[0] ?? '',
+    );
+    const configured = new URL(
+      process.env.EMAIL_VERIFICATION_URL ??
+        'http://localhost:4200/verify-email',
+    );
+    expect(englishUrl.origin + englishUrl.pathname).toBe(
+      configured.origin + configured.pathname,
+    );
+    expect(english.HTML).toContain('lang="en"');
+    await http()
+      .post('/auth/email/verify')
+      .send({ token: englishUrl.searchParams.get('token') })
+      .expect(200);
   }, 20_000);
 });

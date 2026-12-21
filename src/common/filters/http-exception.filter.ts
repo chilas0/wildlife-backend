@@ -39,7 +39,16 @@ export class HttpExceptionFilter implements ExceptionFilter {
       if (error.type === 'entity.too.large') status = 413;
       if (error.type === 'entity.parse.failed') status = 400;
     }
-    const [code, message] = errors[status] ?? ['HTTP_ERROR', 'Request failed'];
+    const detail = error instanceof HttpException ? error.getResponse() : null;
+    const verificationRequired =
+      status === 403 &&
+      detail &&
+      typeof detail === 'object' &&
+      'code' in detail &&
+      detail.code === 'EMAIL_NOT_VERIFIED';
+    const [code, message] = verificationRequired
+      ? ['EMAIL_NOT_VERIFIED', 'Email verification required']
+      : (errors[status] ?? ['HTTP_ERROR', 'Request failed']);
     const requestId = response.getHeader('X-Request-Id');
     if (status >= 500) {
       this.logger.error(

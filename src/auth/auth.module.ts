@@ -1,4 +1,6 @@
 import { Module } from '@nestjs/common';
+import { EmailVerificationController } from './email-verification.controller';
+import { EmailVerificationService } from './email-verification.service';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
 import { AppConfig } from '../config/app.config';
@@ -38,9 +40,14 @@ import type { PasswordResetDelivery } from './password-recovery.service';
       }),
     }),
   ],
-  controllers: [AuthController, PasswordRecoveryController],
+  controllers: [
+    AuthController,
+    PasswordRecoveryController,
+    EmailVerificationController,
+  ],
   providers: [
     AuthService,
+    EmailVerificationService,
     JwtStrategy,
     PasswordRecoveryService,
     {

@@ -36,3 +36,7 @@ Para compilar usa `npm.cmd run build`. Para ejecutar la salida local con las var
 ## Correo local
 
 Ejecuta `docker compose -f compose.mail.yaml up -d --wait`. En tu configuración local, activa `MAIL_ENABLED=true`, define `PASSWORD_RESET_TTL_SECONDS` y conserva los valores de Mailpit de `.env.example`. Inicia el backend con `npm.cmd run start:dev` y abre `http://127.0.0.1:8025`. La guía [TESTING.md](docs/TESTING.md) incluye la secuencia de Postman y la comprobación de sesión revocada.
+
+## Gestión de usuarios v0.3.0
+
+La rama implementa registro con perfil, verificación obligatoria, catálogo oficial de Costa Rica y libreta de direcciones. Consulta [contratos](docs/API_CONTRACTS.md), [Postman](docs/USER_MANAGEMENT_POSTMAN.md) y [migración y seeder](docs/USER_MANAGEMENT_RELEASE.md).

@@ -17,7 +17,7 @@ export function configureHttp(app: NestExpressApplication): void {
     }),
   );
   app.use(((request, response, next) => {
-    if (/^\/auth(?:\/|$)/i.test(request.path)) {
+    if (/^\/(?:auth|users)(?:\/|$)/i.test(request.path)) {
       response.setHeader('Cache-Control', 'no-store');
     }
     response.setHeader('X-Request-Id', randomUUID());

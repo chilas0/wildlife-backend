@@ -23,20 +23,24 @@ model AuthSession {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
-
 model User {
-  id        Int      @id @default(autoincrement())
-  email     String   @unique
-  password  String
-  isActive  Boolean  @default(true)
+  id       Int     @id @default(autoincrement())
+  email    String  @unique
+  password String
+  isActive Boolean @default(true)
 
   role Role @default(CLIENT)
 
   createAt  DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  sessions AuthSession[]
-  passwordReset PasswordReset?
+  emailVerifiedAt    DateTime?
+  profile            UserProfile?
+  verificationTokens EmailVerificationToken[]
+  verificationAudit  EmailVerificationAudit?
+  addresses          UserAddress[]
+  sessions           AuthSession[]
+  passwordReset      PasswordReset?
 }
 
 model PasswordReset {
@@ -45,4 +49,101 @@ model PasswordReset {
   expiresAt DateTime
   usedAt    DateTime?
   user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum PreferredLanguage {
+  ES
+  EN
+}
+
+enum PreferredCurrency {
+  CRC
+  USD
+}
+
+model UserProfile {
+  id                Int               @id @default(autoincrement())
+  userId            Int               @unique
+  user              User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  firstName         String
+  lastName          String
+  phone             String
+  preferredLanguage PreferredLanguage @default(ES)
+  preferredCurrency PreferredCurrency @default(CRC)
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+}
+
+model EmailVerificationToken {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId, createdAt])
+  @@index([expiresAt])
+}
+
+model EmailVerificationAudit {
+  userId     Int      @id
+  user       User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+  operator   String
+  ticket     String
+  verifiedAt DateTime
+}
+
+model Province {
+  id       Int      @id @default(autoincrement())
+  code     String   @unique
+  name     String
+  isActive Boolean  @default(true)
+  cantons  Canton[]
+}
+
+model Canton {
+  id         Int        @id @default(autoincrement())
+  code       String     @unique
+  name       String
+  provinceId Int
+  province   Province   @relation(fields: [provinceId], references: [id], onDelete: Restrict)
+  isActive   Boolean    @default(true)
+  districts  District[]
+
+  @@index([provinceId, code])
+}
+
+model District {
+  id        Int           @id @default(autoincrement())
+  code      String        @unique
+  name      String
+  cantonId  Int
+  canton    Canton        @relation(fields: [cantonId], references: [id], onDelete: Restrict)
+  isActive  Boolean       @default(true)
+  addresses UserAddress[]
+
+  @@index([cantonId, code])
+}
+
+model UserAddress {
+  id                     Int      @id @default(autoincrement())
+  userId                 Int
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  districtId             Int
+  district               District @relation(fields: [districtId], references: [id], onDelete: Restrict)
+  label                  String
+  recipientName          String
+  phone                  String
+  addressLine            String
+  postalCode             String?
+  additionalInstructions String?
+  isDefault              Boolean  @default(false)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  @@index([userId, id])
+  @@index([districtId])
 }

@@ -27,7 +27,7 @@ function escapeHtml(value: string): string {
     .replaceAll("'", '&#39;');
 }
 
-function layout(locale: MailLocale, content: string): string {
+export function layout(locale: MailLocale, content: string): string {
   return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"></head>
 <body style="margin:0;background:#F5F3EB;color:#171B19;font-family:Montserrat,Arial,sans-serif">

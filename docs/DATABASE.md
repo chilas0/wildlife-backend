@@ -57,3 +57,7 @@ Aplicar por orden de historial tras autorización. SQL exacto en [creación de P
 2. Validar `pg_restore --list <archivo>`. Restaurar a una base separada y vacía con `pg_restore --exit-on-error --dbname=<base-de-restauracion> <archivo>`. Comparar el historial, esquema y conteos de las tablas y sesiones antes de aprobar el corte.
 3. Si falla el retiro, mantener detenidos los escritores. El DDL transaccional revierte el retiro. Inspeccionar el esquema real y la entrada de Prisma antes de resolver la migración fallida o reintentar. La migración previa de recuperación puede haber quedado aplicada.
 4. Si hay que revertir un retiro ya confirmado, restaurar el respaldo completo a otra base, verificar los datos y el historial y cambiar la conexión junto con la versión compatible del backend. Si se reabrieron escrituras, conciliar los cambios posteriores al respaldo antes de cambiar de base.
+
+## Gestión de usuarios v0.3.0
+
+La migración 20261208120000_user_management añade verificación, perfil opcional histórico, auditoría, catálogo y direcciones. Conserva los datos de autenticación y añade un índice único parcial para la dirección predeterminada. Consulta [diagrama y restricciones](USER_MANAGEMENT_ARCHITECTURE.md), [catálogo](LOCATIONS_CATALOG.md) y [corte manual](USER_MANAGEMENT_RELEASE.md).

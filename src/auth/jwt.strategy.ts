@@ -43,7 +43,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
         id: payload.sid,
         userId: payload.sub,
         expiresAt: { gt: new Date() },
-        user: { isActive: true },
+        user: { isActive: true, emailVerifiedAt: { not: null } },
       },
       select: { user: { select: { id: true, email: true, role: true } } },
     });
