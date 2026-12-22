@@ -1,6 +1,6 @@
 # KOWÖ FOTOARTE — Backend
 
-**Al iniciar cada sesión consulta expresamente [WEB/AGENTS.md](../AGENTS.md) y después este archivo.** Resuelve el enlace desde la raíz de wildlife-backend. La carga automática del padre no está garantizada. Aplica el protocolo general de recuperación, calidad, autorizaciones y cierre.
+**Al iniciar cada sesión consulta expresamente [WEB/AGENTS-general.md](../AGENTS-general.md) y después este archivo.** Aplica la política permanente de [GitHub Actions y CI/CD](../AGENTS-general.md#github-actions-y-cicd). Resuelve el enlace desde la raíz de wildlife-backend. La carga automática del padre no está garantizada. Aplica el protocolo general de recuperación, calidad, autorizaciones y cierre.
 
 ## Mapa de contexto
 

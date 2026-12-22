@@ -1,4 +1,5 @@
-import { Body, Controller, HttpCode, Post } from '@nestjs/common';
+import { resolveLocale } from '../email-templates/content';
+import { Body, Headers, Controller, HttpCode, Post } from '@nestjs/common';
 import { Matches } from 'class-validator';
 import { EmailDto } from './dto/register.dto';
 import { EmailVerificationService } from './email-verification.service';
@@ -21,8 +22,11 @@ export class EmailVerificationController {
 
   @Post('resend')
   @HttpCode(202)
-  resend(@Body() { email }: EmailDto) {
-    this.verification.resend(email);
+  resend(
+    @Body() { email }: EmailDto,
+    @Headers('accept-language') language?: string,
+  ) {
+    this.verification.resend(email, resolveLocale(language));
     return { message: 'EMAIL_VERIFICATION_REQUEST_PROCESSED' };
   }
 }

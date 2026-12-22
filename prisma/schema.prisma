@@ -147,3 +147,52 @@ model UserAddress {
   @@index([userId, id])
   @@index([districtId])
 }
+
+enum EmailTemplateStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model EmailTemplate {
+  id          Int                    @id @default(autoincrement())
+  code        String                 @unique @db.VarChar(64)
+  name        String                 @db.VarChar(120)
+  description String                 @db.VarChar(400)
+  createdAt   DateTime               @default(now())
+  updatedAt   DateTime               @updatedAt
+  versions    EmailTemplateVersion[]
+}
+
+model EmailTemplateVersion {
+  id           Int                        @id @default(autoincrement())
+  templateId   Int
+  template     EmailTemplate              @relation(fields: [templateId], references: [id], onDelete: Restrict)
+  version      Int
+  status       EmailTemplateStatus        @default(DRAFT)
+  createdAt    DateTime                   @default(now())
+  publishedAt  DateTime?
+  archivedAt   DateTime?
+  translations EmailTemplateTranslation[]
+
+  @@unique([templateId, version])
+}
+
+model EmailTemplateTranslation {
+  id               Int                  @id @default(autoincrement())
+  versionId        Int
+  version          EmailTemplateVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  language         PreferredLanguage
+  subject          String               @db.VarChar(160)
+  preheader        String               @db.VarChar(200)
+  title            String               @db.VarChar(120)
+  greeting         String               @db.VarChar(100)
+  genericGreeting  String               @db.VarChar(80)
+  body             String               @db.VarChar(1200)
+  buttonText       String               @db.VarChar(80)
+  expirationText   String               @db.VarChar(240)
+  fallbackLinkText String               @db.VarChar(240)
+  securityNotice   String               @db.VarChar(400)
+
+  @@unique([versionId, language])
+}

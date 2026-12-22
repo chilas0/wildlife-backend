@@ -1,0 +1,18 @@
+*   [33mae36e48[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m Merge feature/user-management into master
+[31m|[m[32m\[m  
+[31m|[m * [33m48e9790[m[33m ([m[1;31morigin/feature/user-management[m[33m, [m[1;32mfeature/user-management[m[33m)[m docs: consolidate agent instructions and project documentation
+[31m|[m[31m/[m  
+*   [33mca7e3c9[m[33m ([m[1;33mtag: [m[1;33mv0.2.0[m[33m)[m merge: integrate email service v0.2.0
+[33m|[m[34m\[m  
+[33m|[m * [33m2eaf2a4[m[33m ([m[1;31morigin/feature/email-service[m[33m, [m[1;32mfeature/email-service[m[33m)[m feat(mail): implement transactional email service and password recovery
+[33m|[m[33m/[m  
+*   [33mf31bcce[m Merge branch '001-Review-software'
+[35m|[m[36m\[m  
+[35m|[m *   [33mc4fc846[m[33m ([m[1;32m001-Review-software[m[33m)[m Merge branch 'refactor/backend-cleanup' into 001-Review-software
+[35m|[m [1;31m|[m[1;32m\[m  
+[35m|[m [1;31m|[m * [33m5c67883[m[33m ([m[1;31morigin/refactor/backend-cleanup[m[33m, [m[1;32mrefactor/backend-cleanup[m[33m)[m feat: establish KOWO authentication and security baseline
+[35m|[m [1;31m|[m[1;31m/[m  
+[35m|[m * [33mdf1693e[m[33m ([m[1;33mtag: [m[1;33mv0.1.0[m[33m, [m[1;31morigin/001-Review-software[m[33m)[m feat(auth): establish authentication and security baseline
+[35m|[m[35m/[m  
+* [33mbb80923[m last
+* [33m752140a[m auth

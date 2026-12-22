@@ -28,3 +28,7 @@ Para `remove_legacy_business`, aplicar el historial hasta el retiro de eventos y
 Carga el catálogo DTA en la base desechable antes de ejecutar test:postgres. Las suites PostgreSQL de usuarios cubren validación de sesiones anteriores, consumo de tokens, perfiles históricos, recuperación, cambio de contraseña, propiedad y concurrencia de direcciones, catálogo y reenvío con MailService simulado. El caso Mailpit valida recuperación y verificación con SMTP real cuando TEST_MAILPIT_URL está configurada.
 
 Para ensayar migración con datos previos, inicia una instancia desechable local, agrega psql al PATH y ejecuta test/user-management-migration.ps1 con -Port y el puerto exclusivo de esa instancia. El script crea una base nueva kowo_test_<hex> con el rol de fixture kowo_fixture, aplica el historial anterior, añade un administrador, una sesión y un registro de recuperación sintéticos y verifica su conservación tras aplicar la nueva migración. También ensaya el CLI y comprueba su auditoría.
+
+## Correo localizado · v0.4.0
+
+Desde kowo-storefront con ambos builds actuales, Docker Linux, Chromium y puerto 4394 libre, ejecutar por separado node e2e/real.mjs --postgres, node e2e/real.mjs --email y node e2e/real.mjs. Cada ejecución prepara servicios desechables. El primer modo verifica la actualización y el segundo genera capturas locales redactadas. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).

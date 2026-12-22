@@ -1,6 +1,6 @@
 {
   "name": "wildlife-backend",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "description": "",
   "author": "",
   "private": true,
@@ -18,6 +18,7 @@
     "test:cov": "jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "jest --config ./test/jest-e2e.json",
+    "seed:email": "ts-node prisma/seed-email-templates.ts",
     "prisma:generate": "prisma generate",
     "test:postgres": "jest --config ./test/jest-postgres.json --runInBand",
     "typecheck": "tsc --noEmit --incremental false"

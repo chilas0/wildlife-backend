@@ -67,7 +67,11 @@ describe('Authentication with isolated PostgreSQL', () => {
       .post('/auth/login')
       .send({ email, password })
       .expect(201);
-    const payload = { refreshToken: String(login.body.refreshToken) };
+    const payload = {
+      refreshToken: String(
+        (login.body as { refreshToken: string }).refreshToken,
+      ),
+    };
     const responses = await Promise.all([
       base().post('/auth/refresh').send(payload),
       base().post('/auth/refresh').send(payload),
@@ -76,13 +80,17 @@ describe('Authentication with isolated PostgreSQL', () => {
       200, 401,
     ]);
     const rotated = responses.find((response) => response.status === 200)!;
-    const token = String(rotated.body.accessToken);
+    const token = String((rotated.body as { accessToken: string }).accessToken);
     await prisma.user.update({ where: { email }, data: { role: Role.ADMIN } });
     await base()
       .get('/auth/me')
       .set('Authorization', bearer(token))
       .expect(200)
-      .expect({ id: registered.body.id, email, role: Role.ADMIN });
+      .expect({
+        id: (registered.body as { id: number }).id,
+        email,
+        role: Role.ADMIN,
+      });
     await base()
       .post('/auth/logout')
       .set('Authorization', bearer(token))
@@ -93,7 +101,9 @@ describe('Authentication with isolated PostgreSQL', () => {
       .expect(401);
     await base()
       .post('/auth/refresh')
-      .send({ refreshToken: rotated.body.refreshToken })
+      .send({
+        refreshToken: (rotated.body as { refreshToken: string }).refreshToken,
+      })
       .expect(401);
   });
 
@@ -105,12 +115,14 @@ describe('Authentication with isolated PostgreSQL', () => {
       .send({ email, password })
       .expect(201);
     await prisma.authSession.updateMany({
-      where: { userId: Number(registered.body.id) },
+      where: { userId: Number((registered.body as { id: number }).id) },
       data: { expiresAt: new Date(0) },
     });
     await base()
       .post('/auth/refresh')
-      .send({ refreshToken: login.body.refreshToken })
+      .send({
+        refreshToken: (login.body as { refreshToken: string }).refreshToken,
+      })
       .expect(401);
     const second = await base()
       .post('/auth/login')
@@ -119,11 +131,16 @@ describe('Authentication with isolated PostgreSQL', () => {
     await prisma.user.update({ where: { email }, data: { isActive: false } });
     await base()
       .post('/auth/refresh')
-      .send({ refreshToken: second.body.refreshToken })
+      .send({
+        refreshToken: (second.body as { refreshToken: string }).refreshToken,
+      })
       .expect(401);
     await base()
       .get('/auth/me')
-      .set('Authorization', bearer(String(second.body.accessToken)))
+      .set(
+        'Authorization',
+        bearer(String((second.body as { accessToken: string }).accessToken)),
+      )
       .expect(401);
   });
 
@@ -141,17 +158,22 @@ describe('Authentication with isolated PostgreSQL', () => {
     const [logout, refresh] = await Promise.all([
       base()
         .post('/auth/logout-all')
-        .set('Authorization', bearer(String(first.body.accessToken))),
+        .set(
+          'Authorization',
+          bearer(String((first.body as { accessToken: string }).accessToken)),
+        ),
       base()
         .post('/auth/refresh')
-        .send({ refreshToken: second.body.refreshToken }),
+        .send({
+          refreshToken: (second.body as { refreshToken: string }).refreshToken,
+        }),
     ]);
     expect(logout.status).toBe(204);
     expect([200, 401]).toContain(refresh.status);
     const token =
       refresh.status === 200
-        ? refresh.body.accessToken
-        : second.body.accessToken;
+        ? (refresh.body as { accessToken: string }).accessToken
+        : (second.body as { accessToken: string }).accessToken;
     await base()
       .get('/auth/me')
       .set('Authorization', bearer(String(token)))
@@ -213,7 +235,10 @@ describe('Authentication with isolated PostgreSQL', () => {
     ]);
     await base()
       .get('/auth/me')
-      .set('Authorization', bearer(String(login.body.accessToken)))
+      .set(
+        'Authorization',
+        bearer(String((login.body as { accessToken: string }).accessToken)),
+      )
       .expect(401);
     await base().post('/auth/login').send({ email, password }).expect(401);
     await base()

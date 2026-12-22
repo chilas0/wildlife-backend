@@ -18,7 +18,12 @@ import { ResetPasswordDto } from './dto/password-recovery.dto';
 export const PASSWORD_RESET_DELIVERY = Symbol('password reset delivery');
 
 export interface PasswordResetDelivery {
-  send(email: string, token: string, locale?: MailLocale): Promise<void>;
+  send(
+    email: string,
+    token: string,
+    locale?: MailLocale,
+    firstName?: string,
+  ): Promise<void>;
 }
 
 function digest(token: string): string {
@@ -62,7 +67,12 @@ export class PasswordRecoveryService {
   ): Promise<void> {
     const user = await this.prisma.user.findUnique({
       where: { email, isActive: true },
-      select: { id: true, email: true, password: true },
+      select: {
+        id: true,
+        email: true,
+        password: true,
+        profile: { select: { firstName: true } },
+      },
     });
     if (!user) {
       return;
@@ -87,7 +97,8 @@ export class PasswordRecoveryService {
       });
       return true;
     });
-    if (issued) await delivery.send(user.email, token, locale);
+    if (issued)
+      await delivery.send(user.email, token, locale, user.profile?.firstName);
   }
 
   async reset({ token, password }: ResetPasswordDto): Promise<void> {

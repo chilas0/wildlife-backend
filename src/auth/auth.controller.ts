@@ -1,5 +1,7 @@
+import { resolveLocale } from '../email-templates/content';
 import {
   Body,
+  Headers,
   Controller,
   Get,
   HttpCode,
@@ -24,8 +26,11 @@ export class AuthController {
   constructor(private readonly authService: AuthService) {}
 
   @Post('register')
-  register(@Body() dto: RegisterDto): Promise<RegistrationResponse> {
-    return this.authService.register(dto);
+  register(
+    @Body() dto: RegisterDto,
+    @Headers('accept-language') language?: string,
+  ): Promise<RegistrationResponse> {
+    return this.authService.register(dto, resolveLocale(language));
   }
 
   @Post('login')

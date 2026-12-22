@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "KOWO API",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "paths": {
     "/auth/register": {
@@ -88,7 +88,22 @@
               }
             }
           }
-        }
+        },
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Accept-Language",
+            "required": false,
+            "description": "Active storefront language. A single en selects English. Defaults to Spanish.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "es",
+                "en"
+              ]
+            }
+          }
+        ]
       }
     },
     "/auth/login": {
@@ -442,7 +457,7 @@
     "/auth/password/forgot": {
       "post": {
         "summary": "Request password recovery",
-        "description": "Accepts the request for asynchronous processing. The response is empty for known and unknown email addresses. The optional locale overrides the configured default.",
+        "description": "Accepts the request for asynchronous processing. The response is empty for known and unknown email addresses. Legacy locale applies only without Accept-Language.",
         "security": [],
         "requestBody": {
           "required": true,
@@ -516,7 +531,22 @@
               }
             }
           }
-        }
+        },
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Accept-Language",
+            "required": false,
+            "description": "Active storefront language. A single en selects English. Defaults to Spanish.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "es",
+                "en"
+              ]
+            }
+          }
+        ]
       }
     },
     "/auth/password/reset": {
@@ -737,7 +767,22 @@
               }
             }
           }
-        }
+        },
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Accept-Language",
+            "required": false,
+            "description": "Active storefront language. A single en selects English. Defaults to Spanish.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "es",
+                "en"
+              ]
+            }
+          }
+        ]
       }
     },
     "/users/me": {
@@ -1760,21 +1805,36 @@
           },
           "preferredLanguage": {
             "type": "string",
-            "enum": ["ES", "EN"],
+            "enum": [
+              "ES",
+              "EN"
+            ],
             "default": "ES"
           },
           "preferredCurrency": {
             "type": "string",
-            "enum": ["CRC", "USD"],
+            "enum": [
+              "CRC",
+              "USD"
+            ],
             "default": "CRC"
           }
         },
-        "required": ["email", "password", "firstName", "lastName", "phone"]
+        "required": [
+          "email",
+          "password",
+          "firstName",
+          "lastName",
+          "phone"
+        ]
       },
       "Login": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["email", "password"],
+        "required": [
+          "email",
+          "password"
+        ],
         "properties": {
           "email": {
             "type": "string",
@@ -1791,7 +1851,9 @@
       "Refresh": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["refreshToken"],
+        "required": [
+          "refreshToken"
+        ],
         "properties": {
           "refreshToken": {
             "type": "string",
@@ -1802,7 +1864,9 @@
       "ForgotPassword": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["email"],
+        "required": [
+          "email"
+        ],
         "properties": {
           "email": {
             "type": "string",
@@ -1811,15 +1875,21 @@
           },
           "locale": {
             "type": "string",
-            "enum": ["es", "en"],
-            "description": "Optional email locale. Uses the server default when omitted."
+            "enum": [
+              "es",
+              "en"
+            ],
+            "description": "Legacy locale without Accept-Language. Defaults to es."
           }
         }
       },
       "ResetPassword": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["token", "password"],
+        "required": [
+          "token",
+          "password"
+        ],
         "properties": {
           "token": {
             "type": "string",
@@ -1849,19 +1919,32 @@
           },
           "emailVerified": {
             "type": "boolean",
-            "enum": [false]
+            "enum": [
+              false
+            ]
           },
           "message": {
             "type": "string",
-            "enum": ["EMAIL_VERIFICATION_REQUIRED"]
+            "enum": [
+              "EMAIL_VERIFICATION_REQUIRED"
+            ]
           }
         },
-        "required": ["id", "email", "emailVerified", "message"]
+        "required": [
+          "id",
+          "email",
+          "emailVerified",
+          "message"
+        ]
       },
       "Profile": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "email", "role"],
+        "required": [
+          "id",
+          "email",
+          "role"
+        ],
         "properties": {
           "id": {
             "type": "integer",
@@ -1874,14 +1957,21 @@
           },
           "role": {
             "type": "string",
-            "enum": ["ADMIN", "PHOTOGRAPHER", "CLIENT"]
+            "enum": [
+              "ADMIN",
+              "PHOTOGRAPHER",
+              "CLIENT"
+            ]
           }
         }
       },
       "Tokens": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["accessToken", "refreshToken"],
+        "required": [
+          "accessToken",
+          "refreshToken"
+        ],
         "properties": {
           "accessToken": {
             "type": "string"
@@ -1895,7 +1985,12 @@
       "Error": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["statusCode", "code", "message", "requestId"],
+        "required": [
+          "statusCode",
+          "code",
+          "message",
+          "requestId"
+        ],
         "properties": {
           "statusCode": {
             "type": "integer"
@@ -1921,7 +2016,9 @@
             "pattern": "^[a-f0-9]{64}$"
           }
         },
-        "required": ["token"]
+        "required": [
+          "token"
+        ]
       },
       "VerificationSuccess": {
         "type": "object",
@@ -1929,10 +2026,14 @@
         "properties": {
           "message": {
             "type": "string",
-            "enum": ["EMAIL_VERIFIED_SUCCESSFULLY"]
+            "enum": [
+              "EMAIL_VERIFIED_SUCCESSFULLY"
+            ]
           }
         },
-        "required": ["message"]
+        "required": [
+          "message"
+        ]
       },
       "VerificationResend": {
         "type": "object",
@@ -1944,7 +2045,9 @@
             "format": "email"
           }
         },
-        "required": ["email"]
+        "required": [
+          "email"
+        ]
       },
       "ResendAccepted": {
         "type": "object",
@@ -1952,10 +2055,14 @@
         "properties": {
           "message": {
             "type": "string",
-            "enum": ["EMAIL_VERIFICATION_REQUEST_PROCESSED"]
+            "enum": [
+              "EMAIL_VERIFICATION_REQUEST_PROCESSED"
+            ]
           }
         },
-        "required": ["message"]
+        "required": [
+          "message"
+        ]
       },
       "PersonalProfile": {
         "type": "object",
@@ -1992,12 +2099,18 @@
           },
           "preferredLanguage": {
             "type": "string",
-            "enum": ["ES", "EN"],
+            "enum": [
+              "ES",
+              "EN"
+            ],
             "default": "ES"
           },
           "preferredCurrency": {
             "type": "string",
-            "enum": ["CRC", "USD"],
+            "enum": [
+              "CRC",
+              "USD"
+            ],
             "default": "CRC"
           },
           "profileCompleted": {
@@ -2045,12 +2158,18 @@
           },
           "preferredLanguage": {
             "type": "string",
-            "enum": ["ES", "EN"],
+            "enum": [
+              "ES",
+              "EN"
+            ],
             "default": "ES"
           },
           "preferredCurrency": {
             "type": "string",
-            "enum": ["CRC", "USD"],
+            "enum": [
+              "CRC",
+              "USD"
+            ],
             "default": "CRC"
           }
         },
@@ -2071,7 +2190,10 @@
             "description": "At most 72 UTF-8 bytes."
           }
         },
-        "required": ["currentPassword", "newPassword"]
+        "required": [
+          "currentPassword",
+          "newPassword"
+        ]
       },
       "Location": {
         "type": "object",
@@ -2089,7 +2211,11 @@
             "type": "string"
           }
         },
-        "required": ["id", "code", "name"]
+        "required": [
+          "id",
+          "code",
+          "name"
+        ]
       },
       "CreateAddress": {
         "type": "object",
@@ -2263,10 +2389,20 @@
                     "$ref": "#/components/schemas/Location"
                   }
                 },
-                "required": ["id", "code", "name", "province"]
+                "required": [
+                  "id",
+                  "code",
+                  "name",
+                  "province"
+                ]
               }
             },
-            "required": ["id", "code", "name", "canton"]
+            "required": [
+              "id",
+              "code",
+              "name",
+              "canton"
+            ]
           }
         },
         "required": [
