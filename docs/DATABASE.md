@@ -61,3 +61,7 @@ Aplicar por orden de historial tras autorización. SQL exacto en [creación de P
 ## Gestión de usuarios v0.3.0
 
 La migración 20261208120000_user_management añade verificación, perfil opcional histórico, auditoría, catálogo y direcciones. Conserva los datos de autenticación y añade un índice único parcial para la dirección predeterminada. Consulta [diagrama y restricciones](USER_MANAGEMENT_ARCHITECTURE.md), [catálogo](LOCATIONS_CATALOG.md) y [corte manual](USER_MANAGEMENT_RELEASE.md).
+
+## Correo localizado · v0.4.0
+
+20261222180000_email_template_management agrega EmailTemplate 1:N EmailTemplateVersion 1:N EmailTemplateTranslation. Claves únicas por código, número dentro de plantilla e idioma dentro de versión. Índice parcial para una publicación como máximo. Los triggers protegen transiciones e inmutabilidad. Aplicar mediante migrate deploy tras revisar historial y respaldo, luego npm.cmd run seed:email. La semilla omite códigos existentes, incluso parciales. Revisarlos y publicar un borrador válido. Conservar el historial ante fallos. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).

@@ -1,9 +1,8 @@
 import { BadRequestException, Injectable, Logger } from '@nestjs/common';
-import { PreferredLanguage } from '@prisma/client';
+import type { MailLocale } from '../config/mail.config';
 import { createHash, randomBytes } from 'node:crypto';
 import { AppConfig } from '../config/app.config';
-import { MailService } from '../mail/mail.service';
-import { renderEmailVerification } from '../mail/email-verification.template';
+import { SecurityMailer } from '../mail/security-email';
 import { lockUser } from '../prisma/lock-user';
 import { PrismaService } from '../prisma/prisma.service';
 import { finalizeVerification } from './verification-state';
@@ -20,7 +19,7 @@ export class EmailVerificationService {
   constructor(
     private readonly prisma: PrismaService,
     private readonly config: AppConfig,
-    private readonly mail: MailService,
+    private readonly mail: SecurityMailer,
   ) {}
 
   issue(now = new Date()) {
@@ -40,15 +39,13 @@ export class EmailVerificationService {
   async send(
     email: string,
     token: string,
-    profile?: {
-      firstName: string;
-      preferredLanguage?: PreferredLanguage;
-    } | null,
+    locale: MailLocale,
+    firstName?: string,
   ): Promise<void> {
     if (!this.config.mail || this.pending >= 32) return;
     this.pending++;
     try {
-      await this.deliver(email, token, profile);
+      await this.deliver(email, token, locale, firstName);
     } finally {
       this.pending--;
     }
@@ -57,41 +54,30 @@ export class EmailVerificationService {
   private async deliver(
     email: string,
     token: string,
-    profile?: {
-      firstName: string;
-      preferredLanguage?: PreferredLanguage;
-    } | null,
+    locale: MailLocale,
+    firstName?: string,
   ): Promise<void> {
     const mailConfig = this.config.mail;
     if (!mailConfig) return;
     try {
-      const locale = profile?.preferredLanguage
-        ? profile.preferredLanguage === PreferredLanguage.ES
-          ? 'es'
-          : 'en'
-        : profile
-          ? 'es'
-          : mailConfig.defaultLocale;
-      await this.mail.send({
-        to: email,
-        ...renderEmailVerification(
-          this.config.emailVerificationUrl,
-          token,
-          locale,
-          this.config.emailVerificationSeconds,
-          profile?.firstName,
-        ),
+      await this.mail.send(email, {
+        code: 'EMAIL_VERIFICATION',
+        base: this.config.emailVerificationUrl,
+        token,
+        locale,
+        seconds: this.config.emailVerificationSeconds,
+        firstName,
       });
     } catch {
       this.logger.warn('Email verification delivery failed');
     }
   }
 
-  resend(email: string): void {
+  resend(email: string, locale: MailLocale): void {
     if (!this.config.mail || this.pending >= 32) return;
     this.pending++;
     setImmediate(() => {
-      void this.reissue(email)
+      void this.reissue(email, locale)
         .catch(() => this.logger.warn('Email verification request failed'))
         .finally(() => {
           this.pending--;
@@ -99,7 +85,7 @@ export class EmailVerificationService {
     });
   }
 
-  private async reissue(email: string) {
+  private async reissue(email: string, locale: MailLocale) {
     const user = await this.prisma.user.findUnique({
       where: { email },
       select: { id: true },
@@ -112,7 +98,7 @@ export class EmailVerificationService {
         where: { id: user.id, email, isActive: true, emailVerifiedAt: null },
         select: {
           email: true,
-          profile: { select: { firstName: true, preferredLanguage: true } },
+          profile: { select: { firstName: true } },
         },
       });
       if (!current) return;
@@ -135,7 +121,12 @@ export class EmailVerificationService {
       return { ...current, token };
     });
     if (delivery)
-      await this.deliver(delivery.email, delivery.token, delivery.profile);
+      await this.deliver(
+        delivery.email,
+        delivery.token,
+        locale,
+        delivery.profile?.firstName,
+      );
   }
 
   async verify(token: string) {

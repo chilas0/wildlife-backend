@@ -1,3 +1,4 @@
+import type { MailLocale } from '../config/mail.config';
 import {
   ConflictException,
   ForbiddenException,
@@ -33,7 +34,10 @@ export class AuthService {
     private readonly verification: EmailVerificationService,
   ) {}
 
-  async register(dto: RegisterDto): Promise<RegistrationResponse> {
+  async register(
+    dto: RegisterDto,
+    locale: MailLocale = 'es',
+  ): Promise<RegistrationResponse> {
     const password = await bcrypt.hash(dto.password, 12);
     const { firstName, lastName, phone, preferredLanguage, preferredCurrency } =
       dto;
@@ -56,7 +60,7 @@ export class AuthService {
         },
         select: { id: true, email: true },
       });
-      await this.verification.send(user.email, token, profile);
+      await this.verification.send(user.email, token, locale, firstName);
       return new RegistrationResponse(user.id, user.email);
     } catch (error) {
       if (

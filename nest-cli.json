@@ -4,6 +4,6 @@
   "sourceRoot": "src",
   "compilerOptions": {
     "deleteOutDir": true,
-    "assets": ["mail/templates/**/*.hbs"]
+    "assets": ["mail/templates/security.hbs", "mail/templates/logo-dark.png"]
   }
 }

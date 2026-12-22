@@ -15,3 +15,7 @@
 | 11. Pruebas manuales | Guía de aceptación en TESTING.md. El flujo se ejecutó de forma automatizada, sin usar la interfaz de Postman. |
 | 12. Documentación | Documentos técnicos y OpenAPI actualizados. |
 | 13. Versión | Paquete permanece en 0.1.0. Aceptación y etiquetas manuales pendientes. |
+
+## Correo localizado · v0.4.0
+
+La composición vigente usa security.hbs compartido, PNG CID y texto plano. Sustituye las composiciones separadas de la etapa anterior. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).

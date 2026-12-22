@@ -95,11 +95,15 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
       .expect(400);
     await http()
       .post('/auth/password/forgot')
+      .set('Accept-Language', 'en')
       .set('Host', 'ignored.example.test')
       .send({ email, locale: 'en' })
       .expect(202, '');
-    const message = await readMessage(email, 'Reset your password');
-    expect(message.Subject).toBe('Reset your password');
+    const message = await readMessage(
+      email,
+      'Reset your password | KOWÖ FOTOARTE',
+    );
+    expect(message.Subject).toBe('Reset your password | KOWÖ FOTOARTE');
     const link = message.Text.match(/https?:\/\/[^\s]+/)?.[0];
     const reset = new URL(link ?? '');
     const trusted = new URL(process.env.PASSWORD_RESET_URL ?? '');
@@ -120,7 +124,7 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
     await http().post('/auth/login').send({ email, password }).expect(403);
     const verification = await readMessage(
       email,
-      'Confirma tu correo electrónico | KOWÖ',
+      'Verifica tu correo electrónico | KOWÖ FOTOARTE',
     );
     const verifyUrl = new URL(
       verification.Text.match(/https?:\/\/[^\s]+/)?.[0] ?? '',
@@ -134,6 +138,7 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
     const englishEmail = randomUUID() + '@example.test';
     await http()
       .post('/auth/register')
+      .set('Accept-Language', 'en')
       .set('Host', 'ignored.example.test')
       .send({
         firstName: 'Ana',
@@ -147,7 +152,7 @@ smtpSuite('password recovery through Mailpit and PostgreSQL', () => {
       .expect(201);
     const english = await readMessage(
       englishEmail,
-      'Verify your email address | KOWÖ',
+      'Verify your email address | KOWÖ FOTOARTE',
     );
     const englishUrl = new URL(
       english.Text.match(/https?:\/\/[^\s]+/)?.[0] ?? '',

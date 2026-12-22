@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { createTransport } from 'nodemailer';
 import { MailConfig } from '../config/mail.config';
 
@@ -22,6 +24,7 @@ export class MailTransportError extends Error {
 }
 
 export function createSmtpTransport(config: MailConfig): MailTransport {
+  const logo = readFileSync(join(__dirname, 'templates/logo-dark.png'));
   const client = createTransport({
     host: config.host,
     port: config.port,
@@ -45,6 +48,17 @@ export function createSmtpTransport(config: MailConfig): MailTransport {
           subject: message.subject,
           html: message.html,
           text: message.text,
+          attachments: message.html.includes('cid:kowo-logo@kowo')
+            ? [
+                {
+                  filename: 'logo.png',
+                  content: logo,
+                  cid: 'kowo-logo@kowo',
+                  contentType: 'image/png',
+                  contentDisposition: 'inline',
+                },
+              ]
+            : [],
         });
       } catch {
         throw new MailTransportError();

@@ -15,7 +15,7 @@ Los errores públicos tienen statusCode, code, message y requestId. Las cuotas d
 
 El contrato legible por herramientas está en [auth.openapi.json](auth.openapi.json).
 
-Los endpoints de eventos y fotos se retiraron. La recuperación requiere SMTP configurado y la migración de `PasswordReset`. Omitir `locale` conserva el contrato anterior y usa `MAIL_DEFAULT_LOCALE`. El 202 indica aceptación para procesamiento, incluso para correos desconocidos, y el cuerpo permanece vacío.
+Los endpoints de eventos y fotos se retiraron. La recuperación requiere SMTP configurado y la migración de `PasswordReset`. Sin cabecera ni `locale` se usa español. El 202 indica aceptación para procesamiento, incluso para correos desconocidos, y el cuerpo permanece vacío.
 
 ## Gestión de usuarios v0.3.0
 
@@ -26,3 +26,7 @@ GET y PATCH /users/me devuelven perfil y preferencias personales. PATCH /users/m
 GET /locations/provinces, GET /locations/provinces/{id}/cantons y GET /locations/cantons/{id}/districts devuelven listas públicas de id, code y name. Las rutas de /users/me/addresses admiten GET y POST en la colección, GET, PATCH y DELETE por id y PATCH por id/default. El límite de direcciones devuelve 409. Una dirección ajena devuelve 404. El valor isDefault se acepta al crear. Para cambiarla se usa la ruta /default.
 
 Consulta [OpenAPI](auth.openapi.json) y [Postman](USER_MANAGEMENT_POSTMAN.md) para campos, respuestas y ejemplos.
+
+## Correo localizado · v0.4.0
+
+POST /auth/register, /auth/email/resend y /auth/password/forgot aceptan Accept-Language. La tienda transmite es o en. Una selección simple en, sin distinguir mayúsculas y tras recortar espacios, elige inglés. Listas, regiones y valores desconocidos usan es. Sin cabecera se usa es salvo locale válido heredado en recuperación directa. Los enlaces /verify-email y /reset-password admiten un solo lang=en o lang=es. Si falta o es inválido se aplica la selección habitual. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).

@@ -68,3 +68,11 @@ El 7 de diciembre de 2026, `npm audit --json` contabilizó **23 entradas** (19 m
 ## Gestión de usuarios v0.3.0
 
 El correo verificado se exige en login, renovación y validación de sesión. La verificación revoca las sesiones previas. La libreta delimita consultas y escrituras por el usuario autenticado. Consulta [controles y riesgo residual de reenvío](USER_MANAGEMENT_ARCHITECTURE.md) y [procedimiento de operador](USER_MANAGEMENT_RELEASE.md).
+
+## Correo localizado · v0.4.0
+
+La publicación valida ambas traducciones. Solo se interpola texto permitido y escapado. La plantilla no controla URL, destinatario ni TTL. Persisten los límites locales y el riesgo de saturación SMTP distribuida. Evitar registrar enlaces y contenido de mensajes. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).
+
+## Validación de cierre de correo · 2026-12-22
+
+Backend · npm audit salió con código 1, 20 entradas moderadas y 4 altas, ninguna crítica. Con --omit=dev permanecen 4 altas en prisma, @prisma/config, deepmerge-ts y effect. El registro anterior del 7 de diciembre contabilizaba 19 moderadas y 4 altas. El lock solo cambió de versión raíz. Las entradas incluyen dependientes y no equivalen a fallos independientes. Se mantiene la evaluación previa sobre el CLI y queda pendiente revisar versiones compatibles y el artefacto de despliegue antes de producción. Se mantienen pendientes la protección avanzada contra saturación y la validación en clientes reales de correo. [Informe consolidado](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md).

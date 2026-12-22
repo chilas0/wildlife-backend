@@ -13,3 +13,7 @@ La solicitud de recuperación reserva una plaza en un grupo de hasta 32 trabajos
 ## Gestión de usuarios v0.3.0
 
 Consulta [arquitectura y diagramas](USER_MANAGEMENT_ARCHITECTURE.md) para dependencias entre módulos, bloqueos y el flujo de verificación.
+
+## Correo localizado · v0.4.0
+
+Angular captura el idioma antes de solicitar CSRF. El BFF normaliza la cabecera. Nest conserva tokens y destinos en Auth, resuelve contenido publicado mediante EmailTemplateModule y delega composición y SMTP en MailModule. La base almacena texto y el backend controla HTML, enlaces y recursos. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).

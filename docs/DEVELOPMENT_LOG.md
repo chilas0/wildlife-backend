@@ -22,3 +22,11 @@
 ## 8 de diciembre de 2026 — gestión de usuarios v0.3.0
 
 Implementados los cambios de autenticación, perfil, direcciones y catálogo territorial. La versión de ambos manifiestos sigue en 0.2.0 hasta la aceptación. Consulta [progreso y evidencia](USER_MANAGEMENT_PROGRESS.md) y [corte manual](USER_MANAGEMENT_RELEASE.md).
+
+## Correo localizado · v0.4.0
+
+2026-12-22 · Integración de correo transaccional ES/EN. Paquete y lock sincronizados. Validación local completada con aceptación pendiente. [Informe y evidencias](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md) · [Aceptación](../../kowo-storefront/docs/EMAIL_MANUAL_ACCEPTANCE.md).
+
+## Cierre de correo · 2026-12-22
+
+El propietario comunicó 16 comprobaciones funcionales satisfactorias, migración aplicada en Wildlife local y seed sin errores visibles. E01–E10 sin confirmación individual. Regresión secuencial · 146 pruebas aprobadas, 0 fallidas y 0 omitidas. Además pasaron 10 casos de correo y 70 comprobaciones HTTP del recorrido general. Sin regresiones funcionales detectadas. Backend v0.4.0 · CONDITIONAL GO para cierre en Git sujeto a aceptación explícita del riesgo de dependencias por el propietario. Storefront v0.2.0 · GO para cierre en Git. Evaluación conjunta · CONDITIONAL GO. Sin certificación de producción. [Informe consolidado](../../kowo-storefront/docs/EMAIL_LOCALIZATION_REPORT.md).

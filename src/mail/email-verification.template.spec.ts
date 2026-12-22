@@ -2,8 +2,8 @@ import { renderEmailVerification } from './email-verification.template';
 
 describe('Email verification templates', () => {
   it.each([
-    ['es', 'Confirma tu correo electrónico | KOWÖ', '86.400 segundos'],
-    ['en', 'Verify your email address | KOWÖ', '86,400 seconds'],
+    ['es', 'Verifica tu correo electrónico | KOWÖ FOTOARTE', '24 horas'],
+    ['en', 'Verify your email address | KOWÖ FOTOARTE', '24 hours'],
   ] as const)(
     'renders %s using the server URL, TTL and escaped HTML',
     (locale, subject, ttl) => {
@@ -22,7 +22,10 @@ describe('Email verification templates', () => {
       expect(message.html).not.toContain(name);
       expect(message.text).toContain(ttl);
       expect(message.text).toContain(
-        'https://store.example.test/verify-email?token=' + token,
+        'https://store.example.test/verify-email?lang=' +
+          locale +
+          '&token=' +
+          token,
       );
     },
   );

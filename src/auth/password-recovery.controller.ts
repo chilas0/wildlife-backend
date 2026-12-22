@@ -1,4 +1,5 @@
-import { Body, Controller, HttpCode, Post } from '@nestjs/common';
+import { resolveLocale } from '../email-templates/content';
+import { Body, Headers, Controller, HttpCode, Post } from '@nestjs/common';
 import {
   RequestPasswordResetDto,
   ResetPasswordDto,
@@ -11,8 +12,11 @@ export class PasswordRecoveryController {
 
   @Post('forgot')
   @HttpCode(202)
-  request(@Body() dto: RequestPasswordResetDto): void {
-    this.recovery.request(dto.email, dto.locale);
+  request(
+    @Body() dto: RequestPasswordResetDto,
+    @Headers('accept-language') language?: string,
+  ): void {
+    this.recovery.request(dto.email, resolveLocale(language ?? dto.locale));
   }
 
   @Post('reset')

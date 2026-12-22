@@ -126,6 +126,7 @@ describe('Verification with isolated PostgreSQL and simulated SMTP', () => {
 
     await http()
       .post('/auth/register')
+      .set('Accept-Language', 'en')
       .send({
         ...details,
         email: randomUUID() + '@example.test',
@@ -134,7 +135,7 @@ describe('Verification with isolated PostgreSQL and simulated SMTP', () => {
       })
       .expect(201);
     expect(send.mock.calls[2][0].subject).toBe(
-      'Verify your email address | KOWÖ',
+      'Verify your email address | KOWÖ FOTOARTE',
     );
   });
 });

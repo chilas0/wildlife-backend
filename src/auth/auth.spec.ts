@@ -30,7 +30,10 @@ describe('Authentication response contracts', () => {
   };
   const prisma = {
     $queryRaw: jest.fn().mockResolvedValue([{ id: 1 }]),
-    user: { findUnique: jest.fn(), create: jest.fn() },
+    user: {
+      findUnique: jest.fn(),
+      create: jest.fn<Promise<typeof account>, [unknown]>(),
+    },
     authSession: {
       create: jest.fn().mockResolvedValue({ id: 2 }),
       findFirst: jest.fn(),
@@ -160,8 +163,8 @@ describe('Authentication response contracts', () => {
       .send({ email: account.email, password: 'fixture-password' })
       .expect(201);
     expect(response.body).toEqual({
-      accessToken: expect.any(String),
-      refreshToken: expect.stringMatching(/^[a-f0-9]{64}$/),
+      accessToken: expect.any(String) as unknown,
+      refreshToken: expect.stringMatching(/^[a-f0-9]{64}$/) as unknown,
     });
   });
 
@@ -196,8 +199,8 @@ describe('Authentication response contracts', () => {
       .expect(200);
 
     expect(response.body).toEqual({
-      accessToken: expect.any(String),
-      refreshToken: expect.stringMatching(/^[a-f0-9]{64}$/),
+      accessToken: expect.any(String) as unknown,
+      refreshToken: expect.stringMatching(/^[a-f0-9]{64}$/) as unknown,
     });
     const { accessToken, refreshToken } = response.body as {
       accessToken: string;
@@ -209,8 +212,8 @@ describe('Authentication response contracts', () => {
       sid: 2,
       iss: 'https://api.example.test',
       aud: 'storefront-test',
-      iat: expect.any(Number),
-      exp: expect.any(Number),
+      iat: expect.any(Number) as unknown,
+      exp: expect.any(Number) as unknown,
     });
     expect(prisma.authSession.updateMany).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -244,7 +247,7 @@ describe('Authentication response contracts', () => {
         .post('/auth/login')
         .send({ email: account.email, password })
         .expect(500);
-      const requestId = response.headers['x-request-id'] as string;
+      const requestId = response.headers['x-request-id'];
       expect(requestId).toMatch(/^[a-f0-9-]{36}$/);
       expect(response.body).toEqual({
         statusCode: 500,

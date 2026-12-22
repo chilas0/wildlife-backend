@@ -70,7 +70,7 @@ describe('Public HTTP boundary', () => {
       .post('/auth/register')
       .send({ password: 'a'.repeat(33 * 1024) })
       .expect(413);
-    expect(response.body.code).toBe('BODY_TOO_LARGE');
+    expect((response.body as { code: string }).code).toBe('BODY_TOO_LARGE');
   });
 
   it('limits login by connection IP and ignores client-supplied forwarded headers', async () => {

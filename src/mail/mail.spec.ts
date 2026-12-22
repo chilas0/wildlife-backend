@@ -59,15 +59,16 @@ describe('transactional email', () => {
   });
 
   it.each([
-    ['es', 'Restablece tu contraseña'],
-    ['en', 'Reset your password'],
+    ['es', 'Restablece tu contraseña | KOWÖ FOTOARTE'],
+    ['en', 'Reset your password | KOWÖ FOTOARTE'],
   ] as const)(
     'renders HTML and plaintext in %s with an encoded token',
     (locale, subject) => {
       const result = renderPasswordReset(
         'https://shop.example.com/reset',
-        '\"><test>&',
+        '"><test>&',
         locale,
+        900,
       );
       expect(result.subject).toBe(subject);
       expect(result.html).toContain(`lang="${locale}"`);

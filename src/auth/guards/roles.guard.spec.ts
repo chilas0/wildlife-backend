@@ -7,7 +7,7 @@ import { RolesGuard } from './roles.guard';
 
 class Operations {
   @Roles(Role.ADMIN)
-  report(): void {}
+  report(this: void): void {}
 }
 
 describe('RolesGuard', () => {
